@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - CBOI</title>
+    <link rel="shortcut icon" href="../assets/images/logo.svg" type="image/x-icon">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/colors-enhance.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@300;400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Progress -->
+    <div class="loading-progress minimal" id="loadingProgress">
+        <div class="loading-container">
+            <div class="loading-brand">
+                <div class="loading-logo">
+                    <img src="../assets/images/logo.svg" alt="CBOI Logo">
+                </div>
+                <span class="loading-name">CBOI</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html">
+                    <span class="logo-icon"><img src="../assets/images/logo.svg" alt="logo"></span>
+                    <span>CBOI</span>
+                </a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <div class="nav-dropdown">
+                    <a href="services.html" class="nav-link active dropdown-toggle">
+                        Services <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="ideation-strategy.html" class="dropdown-link">Ideation & Strategy</a>
+                        <a href="design-innovation.html" class="dropdown-link">Design Innovation</a>
+                        <a href="digital-transformation.html" class="dropdown-link">Digital Transformation</a>
+                        <a href="innovation-workshops.html" class="dropdown-link">Innovation Workshops</a>
+                    </div>
+                </div>
+                <div class="nav-dropdown">
+                    <a href="about.html" class="nav-link dropdown-toggle">
+                        Company <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="about.html" class="dropdown-link">About Us</a>
+                        <a href="team.html" class="dropdown-link">Our Team</a>
+                        <a href="case-study.html" class="dropdown-link">Case Studies</a>
+                        <a href="faqs.html" class="dropdown-link">FAQs</a>
+                    </div>
+                </div>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="contact.html" class="btn btn-nav">Get Started</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Services Hero Section with Video Background -->
+    <section class="services-hero">
+        <div class="video-background">
+            <video autoplay muted loop id="services-video">
+                <source src="../assets/videos/v1.mp4" type="video/mp4">
+                <img src="../assets/images/services.jpg" alt="Services Background">
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+        
+        <div class="container">
+            <div class="services-hero-content">
+                <h1 class="services-title" data-aos="fade-up" data-aos-delay="200">Comprehensive Innovation Services</h1>
+                <p class="services-subtitle" data-aos="fade-up" data-aos-delay="400">From strategic ideation to technical implementation, we provide end-to-end innovation solutions that drive meaningful transformation and sustainable growth.</p>
+                <div class="services-stats" data-aos="fade-up" data-aos-delay="600">
+                    <div class="services-stat">
+                        <div class="stat-number" data-count="150">150+</div>
+                        <div class="stat-label">Projects Delivered</div>
+                    </div>
+                    <div class="services-stat">
+                        <div class="stat-number" data-count="98">98%</div>
+                        <div class="stat-label">Client Success Rate</div>
+                    </div>
+                    <div class="services-stat">
+                        <div class="stat-number" data-count="42">42</div>
+                        <div class="stat-label">Expert Consultants</div>
+                    </div>
+                    <div class="services-stat">
+                        <div class="stat-number" data-count="18">18</div>
+                        <div class="stat-label">Industries Served</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Services Navigation -->
+    <section class="services-nav-section">
+        <div class="container">
+            <div class="services-categories">
+                <button class="service-category-btn active btn-pulse" data-category="all">All Services</button>
+                <button class="service-category-btn btn-pulse" data-category="strategy">Strategy</button>
+                <button class="service-category-btn btn-pulse" data-category="design">Design</button>
+                <button class="service-category-btn btn-pulse" data-category="technology">Technology</button>
+                <button class="service-category-btn btn-pulse" data-category="transformation">Transformation</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Services Section -->
+    <section class="section main-services">
+        <div class="container">
+            <!-- Strategy Services -->
+            <div class="service-category" data-category="strategy">
+                <div class="category-header" data-aos="fade-up">
+                    <div class="category-icon">
+                        <i class="fas fa-chess-queen"></i>
+                    </div>
+                    <div class="category-info">
+                        <h2>Strategy & Innovation</h2>
+                        <p>Strategic planning and innovation frameworks to help organizations define their future direction and create sustainable competitive advantage.</p>
+                    </div>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card detailed" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3>Innovation Strategy</h3>
+                            <div class="service-badge">Most Popular</div>
+                        </div>
+                        <div class="service-content">
+                            <p class="service-description">Comprehensive innovation roadmaps and strategic planning to align your organization's vision with actionable initiatives.</p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i> Innovation capability assessment</li>
+                                <li><i class="fas fa-check"></i> Strategic roadmap development</li>
+                                <li><i class="fas fa-check"></i> Portfolio management framework</li>
+                                <li><i class="fas fa-check"></i> Innovation metrics and KPIs</li>
+                            </ul>
+                            <div class="service-meta">
+                                <div class="service-duration">
+                                    <i class="fas fa-clock"></i>
+                                    <span>8-12 weeks</span>
+                                </div>
+                                <div class="service-team">
+                                    <i class="fas fa-users"></i>
+                                    <span>2-4 consultants</span>
+                                </div>
+                            </div>
+                            <div class="service-cta">
+                                <a href="contact.html" class="btn btn-primary btn-pulse">Get Started</a>
+                                <a href="#" class="btn-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card detailed" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <h3>Ideation & Concept Development</h3>
+                        </div>
+                        <div class="service-content">
+                            <p class="service-description">Structured brainstorming and concept development sessions to generate and validate breakthrough ideas.</p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i> Design thinking workshops</li>
+                                <li><i class="fas fa-check"></i> Customer journey mapping</li>
+                                <li><i class="fas fa-check"></i> Opportunity identification</li>
+                                <li><i class="fas fa-check"></i> Concept testing and validation</li>
+                            </ul>
+                            <div class="service-meta">
+                                <div class="service-duration">
+                                    <i class="fas fa-clock"></i>
+                                    <span>4-6 weeks</span>
+                                </div>
+                                <div class="service-team">
+                                    <i class="fas fa-users"></i>
+                                    <span>2-3 consultants</span>
+                                </div>
+                            </div>
+                            <div class="service-cta">
+                                <a href="contact.html" class="btn btn-primary btn-pulse">Get Started</a>
+                                <a href="#" class="btn-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card detailed" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3>Market Intelligence & Trends</h3>
+                        </div>
+                        <div class="service-content">
+                            <p class="service-description">Comprehensive market analysis and trend forecasting to identify emerging opportunities and threats.</p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i> Competitive landscape analysis</li>
+                                <li><i class="fas fa-check"></i> Emerging trend identification</li>
+                                <li><i class="fas fa-check"></i> Technology scouting</li>
+                                <li><i class="fas fa-check"></i> Scenario planning</li>
+                            </ul>
+                            <div class="service-meta">
+                                <div class="service-duration">
+                                    <i class="fas fa-clock"></i>
+                                    <span>6-8 weeks</span>
+                                </div>
+                                <div class="service-team">
+                                    <i class="fas fa-users"></i>
+                                    <span>1-2 consultants</span>
+                                </div>
+                            </div>
+                            <div class="service-cta">
+                                <a href="contact.html" class="btn btn-primary btn-pulse">Get Started</a>
+                                <a href="#" class="btn-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Design Services -->
+            <div class="service-category" data-category="design">
+                <div class="category-header" data-aos="fade-up">
+                    <div class="category-icon">
+                        <i class="fas fa-pencil-ruler"></i>
+                    </div>
+                    <div class="category-info">
+                        <h2>Design & Experience</h2>
+                        <p>Human-centered design approaches that create meaningful experiences and breakthrough products your customers will love.</p>
+                    </div>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card detailed" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-magic"></i>
+                            </div>
+                            <h3>UX/UI Design</h3>
+                        </div>
+                        <div class="service-content">
+                            <p class="service-description">End-to-end user experience and interface design that combines aesthetics with functionality.</p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i> User research and testing</li>
+                                <li><i class="fas fa-check"></i> Wireframing and prototyping</li>
+                                <li><i class="fas fa-check"></i> Interaction design</li>
+                                <li><i class="fas fa-check"></i> Design system creation</li>
+                            </ul>
+                            <div class="service-meta">
+                                <div class="service-duration">
+                                    <i class="fas fa-clock"></i>
+                                    <span>8-16 weeks</span>
+                                </div>
+                                <div class="service-team">
+                                    <i class="fas fa-users"></i>
+                                    <span>2-4 designers</span>
+                                </div>
+                            </div>
+                            <div class="service-cta">
+                                <a href="contact.html" class="btn btn-primary btn-pulse">Get Started</a>
+                                <a href="#" class="btn-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card detailed" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <h3>Product Design & Development</h3>
+                            <div class="service-badge">Featured</div>
+                        </div>
+                        <div class="service-content">
+                            <p class="service-description">Complete product design and development from concept to launch, ensuring market fit and user satisfaction.</p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i> Product strategy and roadmap</li>
+                                <li><i class="fas fa-check"></i> MVP development</li>
+                                <li><i class="fas fa-check"></i> User testing and iteration</li>
+                                <li><i class="fas fa-check"></i> Launch planning and support</li>
+                            </ul>
+                            <div class="service-meta">
+                                <div class="service-duration">
+                                    <i class="fas fa-clock"></i>
+                                    <span>12-24 weeks</span>
+                                </div>
+                                <div class="service-team">
+                                    <i class="fas fa-users"></i>
+                                    <span>3-6 specialists</span>
+                                </div>
+                            </div>
+                            <div class="service-cta">
+                                <a href="contact.html" class="btn btn-primary btn-pulse">Get Started</a>
+                                <a href="#" class="btn-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card detailed" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <h3>Service Design</h3>
+                        </div>
+                        <div class="service-content">
+                            <p class="service-description">Holistic service design that creates seamless customer experiences across all touchpoints.</p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i> Customer journey mapping</li>
+                                <li><i class="fas fa-check"></i> Service blueprinting</li>
+                                <li><i class="fas fa-check"></i> Touchpoint optimization</li>
+                                <li><i class="fas fa-check"></i> Experience measurement</li>
+                            </ul>
+                            <div class="service-meta">
+                                <div class="service-duration">
+                                    <i class="fas fa-clock"></i>
+                                    <span>6-12 weeks</span>
+                                </div>
+                                <div class="service-team">
+                                    <i class="fas fa-users"></i>
+                                    <span>2-3 designers</span>
+                                </div>
+                            </div>
+                            <div class="service-cta">
+                                <a href="contact.html" class="btn btn-primary btn-pulse">Get Started</a>
+                                <a href="#" class="btn-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technology Services -->
+            <div class="service-category" data-category="technology">
+                <div class="category-header" data-aos="fade-up">
+                    <div class="category-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="category-info">
+                        <h2>Technology & Engineering</h2>
+                        <p>Cutting-edge technology solutions and engineering expertise to bring your innovative ideas to life with robust, scalable implementations.</p>
+                    </div>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card detailed" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h3>AI & Machine Learning</h3>
+                            <div class="service-badge">Hot</div>
+                        </div>
+                        <div class="service-content">
+                            <p class="service-description">Intelligent systems and machine learning solutions that automate processes and unlock new capabilities.</p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i> AI strategy and use case identification</li>
+                                <li><i class="fas fa-check"></i> Machine learning model development</li>
+                                <li><i class="fas fa-check"></i> Natural language processing</li>
+                                <li><i class="fas fa-check"></i> Computer vision solutions</li>
+                            </ul>
+                            <div class="service-meta">
+                                <div class="service-duration">
+                                    <i class="fas fa-clock"></i>
+                                    <span>12-20 weeks</span>
+                                </div>
+                                <div class="service-team">
+                                    <i class="fas fa-users"></i>
+                                    <span>3-5 engineers</span>
+                                </div>
+                            </div>
+                            <div class="service-cta">
+                                <a href="contact.html" class="btn btn-primary btn-pulse">Get Started</a>
+                                <a href="#" class="btn-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card detailed" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-cloud"></i>
+                            </div>
+                            <h3>Cloud & DevOps</h3>
+                        </div>
+                        <div class="service-content">
+                            <p class="service-description">Scalable cloud infrastructure and DevOps practices to accelerate development and ensure reliability.</p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i> Cloud migration strategy</li>
+                                <li><i class="fas fa-check"></i> Infrastructure as code</li>
+                                <li><i class="fas fa-check"></i> CI/CD pipeline setup</li>
+                                <li><i class="fas fa-check"></i> Monitoring and optimization</li>
+                            </ul>
+                            <div class="service-meta">
+                                <div class="service-duration">
+                                    <i class="fas fa-clock"></i>
+                                    <span>8-16 weeks</span>
+                                </div>
+                                <div class="service-team">
+                                    <i class="fas fa-users"></i>
+                                    <span>2-4 engineers</span>
+                                </div>
+                            </div>
+                            <div class="service-cta">
+                                <a href="contact.html" class="btn btn-primary btn-pulse">Get Started</a>
+                                <a href="#" class="btn-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card detailed" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3>Cybersecurity & Compliance</h3>
+                        </div>
+                        <div class="service-content">
+                            <p class="service-description">Robust security frameworks and compliance solutions to protect your innovations and data.</p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i> Security assessment and audit</li>
+                                <li><i class="fas fa-check"></i> Threat modeling and mitigation</li>
+                                <li><i class="fas fa-check"></i> Compliance framework implementation</li>
+                                <li><i class="fas fa-check"></i> Security training and awareness</li>
+                            </ul>
+                            <div class="service-meta">
+                                <div class="service-duration">
+                                    <i class="fas fa-clock"></i>
+                                    <span>6-12 weeks</span>
+                                </div>
+                                <div class="service-team">
+                                    <i class="fas fa-users"></i>
+                                    <span>2-3 specialists</span>
+                                </div>
+                            </div>
+                            <div class="service-cta">
+                                <a href="contact.html" class="btn btn-primary btn-pulse">Get Started</a>
+                                <a href="#" class="btn-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Transformation Services -->
+            <div class="service-category" data-category="transformation">
+                <div class="category-header" data-aos="fade-up">
+                    <div class="category-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <div class="category-info">
+                        <h2>Digital Transformation</h2>
+                        <p>Comprehensive digital transformation programs that modernize your organization and prepare you for the future.</p>
+                    </div>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card detailed" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <h3>Digital Strategy & Roadmapping</h3>
+                        </div>
+                        <div class="service-content">
+                            <p class="service-description">End-to-end digital transformation strategy and execution roadmap tailored to your organization's needs.</p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i> Digital maturity assessment</li>
+                                <li><i class="fas fa-check"></i> Transformation roadmap</li>
+                                <li><i class="fas fa-check"></i> Change management planning</li>
+                                <li><i class="fas fa-check"></i> ROI analysis and business case</li>
+                            </ul>
+                            <div class="service-meta">
+                                <div class="service-duration">
+                                    <i class="fas fa-clock"></i>
+                                    <span>8-12 weeks</span>
+                                </div>
+                                <div class="service-team">
+                                    <i class="fas fa-users"></i>
+                                    <span>3-5 consultants</span>
+                                </div>
+                            </div>
+                            <div class="service-cta">
+                                <a href="contact.html" class="btn btn-primary btn-pulse">Get Started</a>
+                                <a href="#" class="btn-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card detailed" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-users-cog"></i>
+                            </div>
+                            <h3>Change Management & Training</h3>
+                        </div>
+                        <div class="service-content">
+                            <p class="service-description">Comprehensive change management and training programs to ensure successful adoption of new technologies and processes.</p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i> Stakeholder engagement</li>
+                                <li><i class="fas fa-check"></i> Training program development</li>
+                                <li><i class="fas fa-check"></i> Communication strategy</li>
+                                <li><i class="fas fa-check"></i> Adoption measurement</li>
+                            </ul>
+                            <div class="service-meta">
+                                <div class="service-duration">
+                                    <i class="fas fa-clock"></i>
+                                    <span>12-24 weeks</span>
+                                </div>
+                                <div class="service-team">
+                                    <i class="fas fa-users"></i>
+                                    <span>2-4 specialists</span>
+                                </div>
+                            </div>
+                            <div class="service-cta">
+                                <a href="contact.html" class="btn btn-primary btn-pulse">Get Started</a>
+                                <a href="#" class="btn-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card detailed" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3>Innovation Workshops</h3>
+                            <div class="service-badge">Popular</div>
+                        </div>
+                        <div class="service-content">
+                            <p class="service-description">Hands-on workshops and training sessions to build innovation capabilities within your organization.</p>
+                            <ul class="service-features">
+                                <li><i class="fas fa-check"></i> Design thinking workshops</li>
+                                <li><i class="fas fa-check"></i> Lean startup methodology</li>
+                                <li><i class="fas fa-check"></i> Agile development training</li>
+                                <li><i class="fas fa-check"></i> Innovation leadership programs</li>
+                            </ul>
+                            <div class="service-meta">
+                                <div class="service-duration">
+                                    <i class="fas fa-clock"></i>
+                                    <span>1-5 days</span>
+                                </div>
+                                <div class="service-team">
+                                    <i class="fas fa-users"></i>
+                                    <span>1-2 facilitators</span>
+                                </div>
+                            </div>
+                            <div class="service-cta">
+                                <a href="contact.html" class="btn btn-primary btn-pulse">Get Started</a>
+                                <a href="#" class="btn-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section process-overview">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up">Our Proven Innovation Process</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">A structured approach that ensures successful outcomes and maximum impact for every project</p>
+            </div>
+            <div class="process-steps-detailed">
+                <div class="process-step-detailed" data-aos="fade-right" data-aos-delay="300">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Discover & Define</h3>
+                        <p>We immerse ourselves in your world to deeply understand your challenges, opportunities, and organizational context.</p>
+                        <ul class="step-features">
+                            <li>Stakeholder interviews</li>
+                            <li>Market research</li>
+                            <li>Opportunity mapping</li>
+                            <li>Problem definition</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="process-step-detailed" data-aos="fade-right" data-aos-delay="400">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Ideate & Create</h3>
+                        <p>We generate bold ideas through collaborative workshops and creative exploration techniques.</p>
+                        <ul class="step-features">
+                            <li>Design thinking workshops</li>
+                            <li>Brainstorming sessions</li>
+                            <li>Concept development</li>
+                            <li>Solution prototyping</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="process-step-detailed" data-aos="fade-right" data-aos-delay="500">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Prototype & Test</h3>
+                        <p>We bring concepts to life through rapid prototyping and iterative user testing.</p>
+                        <ul class="step-features">
+                            <li>Rapid prototyping</li>
+                            <li>User testing sessions</li>
+                            <li>Feedback integration</li>
+                            <li>Iterative refinement</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="process-step-detailed" data-aos="fade-right" data-aos-delay="600">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Implement & Scale</h3>
+                        <p>We execute the final solution and scale it across your organization for maximum impact.</p>
+                        <ul class="step-features">
+                            <li>Solution implementation</li>
+                            <li>Change management</li>
+                            <li>Performance monitoring</li>
+                            <li>Scaling strategy</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced CTA Section -->
+    <section class="section cta enhanced-cta">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2>Ready to Transform Your Organization?</h2>
+                <p>Let's discuss how our innovation services can drive growth and create lasting impact for your business</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-pulse">
+                        <i class="fas fa-calendar"></i> Schedule Consultation
+                    </a>
+                    <a href="tel:+15551234567" class="btn btn-secondary btn-pulse">
+                        <i class="fas fa-phone"></i> Call Our Experts
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon"><img src="../assets/images/logo-white.svg" alt="#"></span>
+                        <span>CBOI</span>
+                    </div>
+                    <p>Council and Board of Innovation - Transforming visionary ideas into impactful realities through creative innovation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Ideation & Strategy</a></li>
+                        <li><a href="services.html">Design Innovation</a></li>
+                        <li><a href="services.html">Digital Transformation</a></li>
+                        <li><a href="services.html">Innovation Workshops</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="gallery.html">Case Studies</a></li>
+                        <li><a href="faqs.html">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Innovation District, Creative City</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> hello@cboi.org</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CBOI - Council and Board of Innovation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        // Enhanced Services Page Animations
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animated Counter for Services Stats
+            function animateCounter(element) {
+                const finalValue = parseInt(element.getAttribute('data-count'));
+                const duration = 2000;
+                const frameDuration = 1000 / 60;
+                const totalFrames = Math.round(duration / frameDuration);
+                let frame = 0;
+                
+                const counter = setInterval(() => {
+                    frame++;
+                    const progress = frame / totalFrames;
+                    const currentValue = Math.round(finalValue * progress);
+                    
+                    element.textContent = currentValue + (element.getAttribute('data-count') === '42' ? '' : (element.getAttribute('data-count') === '98' ? '%' : '+'));
+                    
+                    if (frame === totalFrames) {
+                        clearInterval(counter);
+                        element.classList.add('animated');
+                        setTimeout(() => {
+                            element.classList.remove('animated');
+                        }, 300);
+                    }
+                }, frameDuration);
+            }
+
+            // Intersection Observer for counters
+            const counterObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        animateCounter(entry.target);
+                        counterObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            // Initialize counters
+            document.querySelectorAll('.services-stat .stat-number[data-count]').forEach(counter => {
+                counterObserver.observe(counter);
+            });
+
+            // Services Filtering Functionality
+            const categoryBtns = document.querySelectorAll('.service-category-btn');
+            const serviceCategories = document.querySelectorAll('.service-category');
+
+            categoryBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Update active button
+                    categoryBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    
+                    const category = btn.dataset.category;
+                    
+                    // Show/hide categories
+                    serviceCategories.forEach(cat => {
+                        if (category === 'all' || cat.dataset.category === category) {
+                            cat.style.display = 'block';
+                            // Animate in
+                            setTimeout(() => {
+                                cat.style.opacity = '1';
+                                cat.style.transform = 'translateY(0)';
+                            }, 100);
+                        } else {
+                            cat.style.opacity = '0';
+                            cat.style.transform = 'translateY(20px)';
+                            setTimeout(() => {
+                                cat.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+
+            // Enhanced service card interactions
+            const serviceCards = document.querySelectorAll('.service-card.detailed');
+            serviceCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-10px) scale(1.02)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+
+            // Video error handling
+            const video = document.getElementById('services-video');
+            if (video) {
+                video.addEventListener('error', function() {
+                    console.log('Video failed to load');
+                    const hero = document.querySelector('.services-hero');
+                    hero.style.background = 'linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%)';
+                });
+            }
+
+            console.log('Enhanced services page animations loaded successfully!');
+        });
+    </script>
+</body>
+</html>

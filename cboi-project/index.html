@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBOI - Council and Board of Innovation</title>
+    <link rel="shortcut icon" href="assets/images/logo.svg" type="image/x-icon">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles-enhance.css">
+    <link rel="stylesheet" href="css/colors-enhance.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@300;400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        /* Clean and Simple Animations */
+        .btn-pulse {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .btn-pulse:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(63, 81, 181, 0.3);
+        }
+
+        /* Animated Stats */
+        .stat-number {
+            position: relative;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+
+        .stat-number.animated {
+            transform: scale(1.1);
+        }
+
+        /* Enhanced Elements */
+        .element {
+            transition: all 0.3s ease;
+            z-index: 2; /* Ensure elements are above the hero-shape */
+        }
+
+        .element:hover {
+            transform: scale(1.1);
+            filter: brightness(1.2);
+        }
+
+        /* Service Card Enhancements */
+        .service-card {
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Fix Hero Shape Positioning */
+        .hero-shape {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 20vw; /* Percentage-based width */
+            height: 20vw; /* Percentage-based height */
+            max-width: 300px;
+            max-height: 300px;
+            min-width: 150px;
+            min-height: 150px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            opacity: 0.1;
+            animation: morph 8s ease-in-out infinite;
+            z-index: 1; /* Ensure it stays behind the floating elements */
+        }
+
+        /* Ensure hero-visual has proper positioning */
+        .hero-visual {
+            position: relative;
+            height: clamp(280px, 35dvh, 420px);
+            min-height: 250px;
+            max-height: 500px;
+        }
+
+        .floating-elements {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            z-index: 2; /* Ensure floating elements are above the shape */
+        }
+
+        /* Enhanced CTA */
+        .enhanced-cta {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--white);
+            color: var(--white);
+        }
+
+        .btn-outline:hover {
+            background: var(--primary);
+            color: var(--white);
+            border: 2px solid var(--primary);
+        }
+
+        /* Mobile Optimizations */
+        @media (max-width: 768px) {
+            .hero-shape {
+                width: 25vw; /* Larger percentage on smaller screens */
+                height: 25vw;
+                max-width: 200px;
+                max-height: 200px;
+            }
+            
+            .hero-visual {
+                height: clamp(240px, 30dvh, 380px);
+                min-height: 200px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-shape {
+                width: 30vw; /* Even larger percentage on very small screens */
+                height: 30vw;
+                max-width: 150px;
+                max-height: 150px;
+            }
+            
+            .hero-visual {
+                height: clamp(220px, 28dvh, 340px);
+                min-height: 180px;
+            }
+            
+            /* Adjust hover effects for touch devices */
+            .element:hover {
+                transform: scale(1.05); /* Smaller scale for mobile */
+            }
+            
+            .service-card:hover {
+                transform: translateY(-3px); /* Smaller lift for mobile */
+            }
+        }
+
+        /* Additional responsive improvements */
+        @media (max-width: 320px) {
+            .hero-shape {
+                width: 35vw;
+                height: 35vw;
+            }
+            
+            .hero-visual {
+                height: 25vh;
+                min-height: 150px;
+            }
+        }
+
+        /* Large screen optimizations */
+        @media (min-width: 1200px) {
+            .hero-shape {
+                width: 15vw; /* Smaller percentage on large screens */
+                height: 15vw;
+            }
+            
+            .hero-visual {
+                height: 45vh;
+            }
+        }
+
+        /* Touch device optimizations */
+        @media (hover: none) and (pointer: coarse) {
+            .btn-pulse:hover {
+                transform: none; /* Remove hover effects on touch devices */
+                box-shadow: none;
+            }
+            
+            .element:hover {
+                transform: none;
+                filter: none;
+            }
+            
+            .service-card:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Progress -->
+    <div class="loading-progress minimal" id="loadingProgress">
+        <div class="loading-container">
+            <div class="loading-brand">
+                <div class="loading-logo">
+                    <img src="assets/images/logo.svg" alt="CBOI Logo">
+                </div>
+                <span class="loading-name">CBOI</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <span class="logo-icon"><img src="assets/images/logo.svg" alt="logo"></span>
+                    <span>CBOI</span>
+                </a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                
+                <!-- Services Dropdown -->
+                <div class="nav-dropdown">
+                    <a href="pages/services.html" class="nav-link dropdown-toggle">
+                        Services <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="pages/ideation-strategy.html" class="dropdown-link">Ideation & Strategy</a>
+                        <a href="pages/design-innovation.html" class="dropdown-link">Design Innovation</a>
+                        <a href="pages/digital-transformation.html" class="dropdown-link">Digital Transformation</a>
+                        <a href="pages/innovation-workshops.html" class="dropdown-link">Innovation Workshops</a>
+                    </div>
+                </div>
+                
+                <!-- Company Dropdown -->
+                <div class="nav-dropdown">
+                    <a href="pages/about.html" class="nav-link dropdown-toggle">
+                        Company <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="pages/about.html" class="dropdown-link">About Us</a>
+                        <a href="pages/team.html" class="dropdown-link">Our Team</a>
+                        <a href="pages/case-study.html" class="dropdown-link">Case Studies</a>
+                        <a href="pages/faqs.html" class="dropdown-link">FAQs</a>
+                    </div>
+                </div>
+                
+                <a href="pages/gallery.html" class="nav-link">Gallery</a>
+                <a href="pages/contact.html" class="nav-link">Contact</a>
+                <a href="pages/contact.html" class="btn btn-nav">Get Started</a>
+            </div>
+
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Video Background -->
+    <section class="hero">
+        <div class="video-background">
+            <video autoplay muted loop playsinline poster="assets/images/pic1.jpg" id="hero-video">
+                <source src="assets/videos/v1.mp4" type="video/mp4">
+                <!-- Fallback image if video doesn't load -->
+                <img src="assets/images/pic1.jpg" alt="Innovation Background">
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+                        Igniting <span class="highlight">Creative Innovation</span> for Tomorrow
+                    </h1>
+                    <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="400">
+                        We transform visionary ideas into impactful realities through cutting-edge strategies and collaborative ecosystems.
+                    </p>
+                    <div class="hero-buttons" data-aos="fade-up" data-aos-delay="600">
+                        <a href="pages/services.html" class="btn btn-primary btn-pulse">Explore Our Work</a>
+                        <a href="pages/contact.html" class="btn btn-secondary btn-pulse">Start a Project</a>
+                    </div>
+                    <div class="hero-stats" data-aos="fade-up" data-aos-delay="800">
+                        <div class="stat">
+                            <div class="stat-number" data-count="150">150+</div>
+                            <div class="stat-label">Innovation Projects</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number" data-count="98">98%</div>
+                            <div class="stat-label">Client Success Rate</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number" data-count="42">42</div>
+                            <div class="stat-label">Creative Experts</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-elements">
+                        <div class="element element-1" data-aos="zoom-in" data-aos-delay="300">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <div class="element element-2" data-aos="zoom-in" data-aos-delay="500">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="element element-3" data-aos="zoom-in" data-aos-delay="700">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                    </div>
+                    <!-- Hero Shape - Fixed positioning and z-index -->
+                    <div class="hero-shape"></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator-home">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Clients Section -->
+    <section class="clients">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up">Trusted by Visionary Brands</h2>
+            </div>
+            <div class="clients-grid">
+                <div class="client-logo" data-aos="fade-up" data-aos-delay="100">InnovateCo</div>
+                <div class="client-logo" data-aos="fade-up" data-aos-delay="200">CreativeLabs</div>
+                <div class="client-logo" data-aos="fade-up" data-aos-delay="300">FutureDesign</div>
+                <div class="client-logo" data-aos="fade-up" data-aos-delay="400">IdeaForge</div>
+                <div class="client-logo" data-aos="fade-up" data-aos-delay="500">VisionaryTech</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section class="section services-preview">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up">Our Innovation Services</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">
+                    Comprehensive solutions to transform your creative vision into reality
+                </p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Ideation & Strategy</h3>
+                    <p>Transformative brainstorming sessions and strategic roadmaps to unlock your organization's creative potential.</p>
+                    <a href="pages/services.html" class="service-link">
+                        Explore <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-icon">
+                        <i class="fas fa-pencil-ruler"></i>
+                    </div>
+                    <h3>Design Innovation</h3>
+                    <p>Human-centered design approaches that create meaningful experiences and breakthrough products.</p>
+                    <a href="pages/services.html" class="service-link">
+                        Explore <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="700">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Digital Transformation</h3>
+                    <p>Future-proof your business with cutting-edge technologies and digital-first strategies.</p>
+                    <a href="pages/services.html" class="service-link">
+                        Explore <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section process">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up">Our Creative Process</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">
+                    A proven methodology for driving innovation and delivering exceptional results
+                </p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step" data-aos="fade-right" data-aos-delay="300">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Discover & Define</h3>
+                        <p>Immerse ourselves in your world to uncover insights and define the innovation challenge.</p>
+                    </div>
+                </div>
+                <div class="process-step" data-aos="fade-right" data-aos-delay="400">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Ideate & Create</h3>
+                        <p>Generate bold ideas through collaborative workshops and creative exploration.</p>
+                    </div>
+                </div>
+                <div class="process-step" data-aos="fade-right" data-aos-delay="500">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Prototype & Test</h3>
+                        <p>Bring concepts to life through rapid prototyping and user testing iterations.</p>
+                    </div>
+                </div>
+                <div class="process-step" data-aos="fade-right" data-aos-delay="600">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Implement & Scale</h3>
+                        <p>Execute the final solution and scale it across your organization for maximum impact.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Work -->
+    <section class="section featured-work">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up">Featured Innovations</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">
+                    Explore our recent projects that pushed creative boundaries
+                </p>
+            </div>
+            <div class="work-grid">
+                <div class="work-item" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="work-image work-image-pic1">
+                        <div class="image-overlay">
+                            <h4>AI-Powered Design System</h4>
+                            <a href="pages/gallery.html" class="btn btn-outline">View Case Study</a>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <h3>Revolutionizing UX Design</h3>
+                        <p>Created an intelligent design system that adapts to user behavior in real-time.</p>
+                    </div>
+                </div>
+                <div class="work-item" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="work-image work-image-pic2">
+                        <div class="image-overlay">
+                            <h4>Sustainable Product Innovation</h4>
+                            <a href="pages/gallery.html" class="btn btn-outline">View Case Study</a>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <h3>Eco-Conscious Packaging</h3>
+                        <p>Designed biodegradable packaging that reduced environmental impact by 75%.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="section-footer">
+                <a href="pages/gallery.html" class="btn btn-primary" data-aos="fade-up" data-aos-delay="700">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up">Client Success Stories</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">
+                    Hear from organizations we've helped transform through innovation
+                </p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="testimonial-content">
+                        <p>"CBOI's creative approach completely transformed our product development process. Their innovative strategies helped us launch three new products in record time."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="assets/images/Sarah-NUVEW.webp" alt="user-image">
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Head of Innovation, InnovateCo</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="testimonial-content">
+                        <p>"Working with CBOI was a game-changer. They brought fresh perspectives and creative solutions that we hadn't considered, leading to a 40% increase in customer engagement."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="assets/images/contact.webp" alt="user-image">
+                        </div>
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <p>CEO, CreativeLabs</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2>Ready to Ignite Your Creative Potential?</h2>
+                <p>Let's collaborate to transform your boldest ideas into groundbreaking innovations</p>
+                <a href="pages/contact.html" class="btn btn-primary btn-pulse">Start Your Innovation Journey</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon"><img src="assets/images/logo-white.svg" alt="logo"></span>
+                        <span>CBOI</span>
+                    </div>
+                    <p>Council and Board of Innovation - Transforming visionary ideas into impactful realities through creative innovation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="pages/services.html">Ideation & Strategy</a></li>
+                        <li><a href="pages/services.html">Design Innovation</a></li>
+                        <li><a href="pages/services.html">Digital Transformation</a></li>
+                        <li><a href="pages/services.html">Innovation Workshops</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="pages/about.html">About Us</a></li>
+                        <li><a href="pages/team.html">Our Team</a></li>
+                        <li><a href="pages/gallery.html">Case Studies</a></li>
+                        <li><a href="pages/faqs.html">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Innovation District, Creative City</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> welcomecboi@cboi.org</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CBOI - Council and Board of Innovation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        // Enhanced Homepage Animations
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animated Counter
+            function animateCounter(element) {
+                const finalValue = parseInt(element.getAttribute('data-count'));
+                const duration = 2000;
+                const frameDuration = 1000 / 60;
+                const totalFrames = Math.round(duration / frameDuration);
+                let frame = 0;
+                
+                const counter = setInterval(() => {
+                    frame++;
+                    const progress = frame / totalFrames;
+                    const currentValue = Math.round(finalValue * progress);
+                    
+                    element.textContent = currentValue + (element.getAttribute('data-count') === '42' ? '' : (element.getAttribute('data-count') === '98' ? '%' : '+'));
+                    
+                    if (frame === totalFrames) {
+                        clearInterval(counter);
+                        element.classList.add('animated');
+                        setTimeout(() => {
+                            element.classList.remove('animated');
+                        }, 300);
+                    }
+                }, frameDuration);
+            }
+
+            // Intersection Observer for counters
+            const counterObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        animateCounter(entry.target);
+                        counterObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            // Initialize counters
+            document.querySelectorAll('.stat-number[data-count]').forEach(counter => {
+                counterObserver.observe(counter);
+            });
+
+            // Enhanced floating elements
+            const floatingElements = document.querySelectorAll('.element');
+            floatingElements.forEach(element => {
+                element.style.cursor = 'pointer';
+            });
+
+            // Video error handling
+            // const video = document.getElementById('hero-video');
+            // if (video) {
+            //     video.addEventListener('error', function() {
+            //         console.log('Video failed to load');
+            //         const hero = document.querySelector('.hero');
+            //         hero.style.background = 'linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%)';
+            //     });
+            // }
+
+            console.log('Homepage animations loaded successfully!');
+        });
+    </script>
+</body>
+</html>

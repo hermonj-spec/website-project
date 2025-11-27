@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Transformation - CBOI</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/colors-enhance.css">
+    <link rel="shortcut icon" href="../assets/images/logo.svg" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@300;400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Progress -->
+    <div class="loading-progress minimal" id="loadingProgress">
+        <div class="loading-container">
+            <div class="loading-brand">
+                <div class="loading-logo">
+                    <img src="../assets/images/logo.svg" alt="CBOI Logo">
+                </div>
+                <span class="loading-name">CBOI</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html">
+                    <span class="logo-icon"><img src="../assets/images/logo.svg" alt="logo"></span>
+                    <span>CBOI</span>
+                </a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <div class="nav-dropdown">
+                    <a href="services.html" class="nav-link active dropdown-toggle">
+                        Services <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="ideation-strategy.html" class="dropdown-link">Ideation & Strategy</a>
+                        <a href="design-innovation.html" class="dropdown-link">Design Innovation</a>
+                        <a href="digital-transformation.html" class="dropdown-link active">Digital Transformation</a>
+                        <a href="innovation-workshops.html" class="dropdown-link">Innovation Workshops</a>
+                    </div>
+                </div>
+                <div class="nav-dropdown">
+                    <a href="about.html" class="nav-link dropdown-toggle">
+                        Company <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="about.html" class="dropdown-link">About Us</a>
+                        <a href="team.html" class="dropdown-link">Our Team</a>
+                        <a href="case-study.html" class="dropdown-link">Case Studies</a>
+                        <a href="faqs.html" class="dropdown-link">FAQs</a>
+                    </div>
+                </div>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="contact.html" class="btn btn-nav">Get Started</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Service Hero Section with Video Background -->
+    <section class="individual-service-hero">
+        <div class="video-background">
+            <video autoplay muted loop id="digital-video">
+                <source src="../assets/videos/v1.mp4" type="video/mp4">
+                <img src="../assets/images/services.jpg" alt="Digital Transformation Background">
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+        
+        <div class="container">
+            <div class="services-hero-content">
+                <h1 class="individual-service-title" data-aos="fade-up" data-aos-delay="200">Digital Transformation</h1>
+                <p class="individual-service-subtitle" data-aos="fade-up" data-aos-delay="400">Future-proof your business with cutting-edge technologies and digital-first strategies that drive growth and innovation.</p>
+                <div class="individual-service-stats" data-aos="fade-up" data-aos-delay="600">
+                    <div class="individual-service-stat">
+                        <div class="stat-number" data-count="175">175+</div>
+                        <div class="stat-label">Digital Projects</div>
+                    </div>
+                    <div class="individual-service-stat">
+                        <div class="stat-number" data-count="89">89%</div>
+                        <div class="stat-label">ROI Improvement</div>
+                    </div>
+                    <div class="individual-service-stat">
+                        <div class="stat-number" data-count="28">28</div>
+                        <div class="stat-label">Tech Experts</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Service Overview -->
+    <section class="individual-service-overview">
+        <div class="container">
+            <div class="individual-overview-grid">
+                <div class="individual-overview-content" data-aos="fade-right">
+                    <h2>Transform Your Business for the Digital Age</h2>
+                    <p>We help organizations leverage technology to streamline operations, enhance customer experiences, and create new revenue streams in an increasingly digital world.</p>
+                    <div class="individual-overview-features">
+                        <div class="individual-feature-item" data-aos="zoom-in" data-aos-delay="200">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Digital Assessment</span>
+                        </div>
+                        <div class="individual-feature-item" data-aos="zoom-in" data-aos-delay="300">
+                            <i class="fas fa-cogs"></i>
+                            <span>Technology Strategy</span>
+                        </div>
+                        <div class="individual-feature-item" data-aos="zoom-in" data-aos-delay="400">
+                            <i class="fas fa-rocket"></i>
+                            <span>Implementation</span>
+                        </div>
+                        <div class="individual-feature-item" data-aos="zoom-in" data-aos-delay="500">
+                            <i class="fas fa-sync-alt"></i>
+                            <span>Continuous Optimization</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="individual-overview-visual" data-aos="fade-left" data-aos-delay="400">
+                    <div class="individual-visual-placeholder">
+                        <i class="fas fa-laptop-code"></i>
+                        <p>Digital Transformation Visualization</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Process Section -->
+    <section class="individual-process-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Our Transformation Framework</h2>
+                <p>A structured approach to digital transformation that ensures success and maximizes ROI</p>
+            </div>
+            <div class="individual-process-timeline">
+                <div class="individual-process-phase" data-aos="fade-right" data-aos-delay="200">
+                    <div class="individual-phase-number">01</div>
+                    <div class="individual-phase-content">
+                        <h3>Digital Assessment</h3>
+                        <p>Comprehensive analysis of your current digital maturity and identification of transformation opportunities.</p>
+                        <ul class="individual-phase-features">
+                            <li>Digital maturity assessment</li>
+                            <li>Technology audit</li>
+                            <li>Opportunity identification</li>
+                            <li>Stakeholder alignment</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="individual-process-phase" data-aos="fade-left" data-aos-delay="300">
+                    <div class="individual-phase-number">02</div>
+                    <div class="individual-phase-content">
+                        <h3>Technology Strategy</h3>
+                        <p>Development of tailored technology roadmaps aligned with your business objectives.</p>
+                        <ul class="individual-phase-features">
+                            <li>Technology selection</li>
+                            <li>Architecture design</li>
+                            <li>Implementation roadmap</li>
+                            <li>ROI analysis</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="individual-process-phase" data-aos="fade-right" data-aos-delay="400">
+                    <div class="individual-phase-number">03</div>
+                    <div class="individual-phase-content">
+                        <h3>Implementation & Integration</h3>
+                        <p>Seamless implementation of digital solutions with minimal disruption to your operations.</p>
+                        <ul class="individual-phase-features">
+                            <li>Agile development</li>
+                            <li>System integration</li>
+                            <li>Data migration</li>
+                            <li>Quality assurance</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="individual-process-phase" data-aos="fade-left" data-aos-delay="500">
+                    <div class="individual-phase-number">04</div>
+                    <div class="individual-phase-content">
+                        <h3>Continuous Optimization</h3>
+                        <p>Ongoing monitoring and optimization to ensure long-term digital success and adaptation.</p>
+                        <ul class="individual-phase-features">
+                            <li>Performance monitoring</li>
+                            <li>User feedback integration</li>
+                            <li>Technology updates</li>
+                            <li>Continuous improvement</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Capabilities Section -->
+    <section class="individual-capabilities-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Our Digital Solutions</h2>
+                <p>Comprehensive technology services to drive your digital transformation</p>
+            </div>
+            <div class="individual-capabilities-grid">
+                <div class="individual-capability-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="individual-capability-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h4>Cloud Migration</h4>
+                    <p>Secure and efficient transition to cloud infrastructure with optimized performance and cost.</p>
+                    <ul>
+                        <li>Cloud strategy</li>
+                        <li>Migration planning</li>
+                        <li>Infrastructure setup</li>
+                        <li>Cost optimization</li>
+                    </ul>
+                </div>
+                <div class="individual-capability-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="individual-capability-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h4>AI & Automation</h4>
+                    <p>Intelligent automation and AI-driven solutions to streamline operations and enhance decision-making.</p>
+                    <ul>
+                        <li>AI strategy</li>
+                        <li>Machine learning</li>
+                        <li>Process automation</li>
+                        <li>Predictive analytics</li>
+                    </ul>
+                </div>
+                <div class="individual-capability-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="individual-capability-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h4>Data Analytics</h4>
+                    <p>Advanced analytics and business intelligence to unlock insights and drive data-driven decisions.</p>
+                    <ul>
+                        <li>Data strategy</li>
+                        <li>BI dashboards</li>
+                        <li>Predictive modeling</li>
+                        <li>Data visualization</li>
+                    </ul>
+                </div>
+                <div class="individual-capability-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="individual-capability-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h4>E-commerce Solutions</h4>
+                    <p>Digital commerce platforms and marketplaces to expand your online presence and revenue.</p>
+                    <ul>
+                        <li>E-commerce strategy</li>
+                        <li>Platform development</li>
+                        <li>Payment integration</li>
+                        <li>Marketplace setup</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Details & Sidebar -->
+    <section class="individual-service-details">
+        <div class="container">
+            <div class="individual-service-grid">
+                <div class="service-content">
+                    <div class="individual-content-block" data-aos="fade-up">
+                        <h3>Why Choose Our Digital Transformation Services?</h3>
+                        <div class="individual-benefits-grid">
+                            <div class="individual-benefit-item" data-aos="zoom-in" data-aos-delay="200">
+                                <i class="fas fa-bullseye"></i>
+                                <h5>Strategic Alignment</h5>
+                                <p>Every technology decision aligns with your business goals and growth strategy.</p>
+                            </div>
+                            <div class="individual-benefit-item" data-aos="zoom-in" data-aos-delay="300">
+                                <i class="fas fa-shield-alt"></i>
+                                <h5>Security First</h5>
+                                <p>Robust security measures integrated into every aspect of your digital transformation.</p>
+                            </div>
+                            <div class="individual-benefit-item" data-aos="zoom-in" data-aos-delay="400">
+                                <i class="fas fa-expand-arrows-alt"></i>
+                                <h5>Scalable Solutions</h5>
+                                <p>Future-proof architectures that grow with your business and adapt to changing needs.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="individual-content-block" data-aos="fade-up" data-aos-delay="200">
+                        <h3>Technologies We Work With</h3>
+                        <div class="individual-tools-showcase">
+                            <div class="individual-tool-category">
+                                <h5>Cloud Platforms</h5>
+                                <div class="individual-tool-tags">
+                                    <span class="individual-tool-tag">AWS</span>
+                                    <span class="individual-tool-tag">Azure</span>
+                                    <span class="individual-tool-tag">Google Cloud</span>
+                                </div>
+                            </div>
+                            <div class="individual-tool-category">
+                                <h5>AI & Data</h5>
+                                <div class="individual-tool-tags">
+                                    <span class="individual-tool-tag">Machine Learning</span>
+                                    <span class="individual-tool-tag">TensorFlow</span>
+                                    <span class="individual-tool-tag">PyTorch</span>
+                                </div>
+                            </div>
+                            <div class="individual-tool-category">
+                                <h5>Development</h5>
+                                <div class="individual-tool-tags">
+                                    <span class="individual-tool-tag">React</span>
+                                    <span class="individual-tool-tag">Node.js</span>
+                                    <span class="individual-tool-tag">Python</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="individual-service-sidebar">
+                    <div class="individual-sidebar-card" data-aos="zoom-in" data-aos-delay="400">
+                        <h4>Service Details</h4>
+                        <div class="individual-service-meta">
+                            <div class="individual-meta-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <strong>Duration</strong>
+                                    <span>8-24 Weeks</span>
+                                </div>
+                            </div>
+                            <div class="individual-meta-item">
+                                <i class="fas fa-users"></i>
+                                <div>
+                                    <strong>Team Size</strong>
+                                    <span>4-10 Experts</span>
+                                </div>
+                            </div>
+                            <div class="individual-meta-item">
+                                <i class="fas fa-laptop-code"></i>
+                                <div>
+                                    <strong>Focus</strong>
+                                    <span>Technology Implementation</span>
+                                </div>
+                            </div>
+                            <div class="individual-meta-item">
+                                <i class="fas fa-chart-bar"></i>
+                                <div>
+                                    <strong>ROI Analysis</strong>
+                                    <span>Included</span>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary btn-full btn-pulse">Start Transformation</a>
+                    </div>
+
+                    <div class="individual-sidebar-card" data-aos="zoom-in" data-aos-delay="500">
+                        <h4>Transformation Deliverables</h4>
+                        <ul class="individual-deliverables-list">
+                            <li><i class="fas fa-check"></i> Digital Strategy Roadmap</li>
+                            <li><i class="fas fa-check"></i> Technology Architecture</li>
+                            <li><i class="fas fa-check"></i> Implementation Plan</li>
+                            <li><i class="fas fa-check"></i> Change Management Strategy</li>
+                            <li><i class="fas fa-check"></i> ROI Analysis Report</li>
+                            <li><i class="fas fa-check"></i> Performance Dashboard</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Metrics -->
+    <section class="individual-success-metrics">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Transformation Success Metrics</h2>
+                <p>Our digital transformation approach delivers measurable business impact</p>
+            </div>
+            <div class="individual-metrics-grid">
+                <div class="individual-metric-item" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="individual-metric-number" data-count="89">89%</div>
+                    <div class="individual-metric-label">ROI Improvement</div>
+                </div>
+                <div class="individual-metric-item" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="individual-metric-number" data-count="3.5">3.5x</div>
+                    <div class="individual-metric-label">Faster Time to Market</div>
+                </div>
+                <div class="individual-metric-item" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="individual-metric-number" data-count="67">67%</div>
+                    <div class="individual-metric-label">Cost Reduction</div>
+                </div>
+                <div class="individual-metric-item" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="individual-metric-number" data-count="92">92%</div>
+                    <div class="individual-metric-label">User Adoption Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced CTA Section -->
+    <section class="individual-service-cta enhanced-cta">
+        <div class="container">
+            <div class="individual-cta-content" data-aos="zoom-in">
+                <h2>Ready to Transform Your Business?</h2>
+                <p>Let's build your digital future together with cutting-edge technology and proven methodologies.</p>
+                <div class="individual-cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-pulse">Start Your Digital Journey</a>
+                    <a href="services.html" class="btn btn-outline btn-pulse">View All Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon"><img src="../assets/images/logo-white.svg" alt="logo"></span>
+                        <span>CBOI</span>
+                    </div>
+                    <p>Council and Board of Innovation - Transforming visionary ideas into impactful realities through creative innovation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="ideation-strategy.html">Ideation & Strategy</a></li>
+                        <li><a href="design-innovation.html">Design Innovation</a></li>
+                        <li><a href="digital-transformation.html">Digital Transformation</a></li>
+                        <li><a href="innovation-workshops.html">Innovation Workshops</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="gallery.html">Case Studies</a></li>
+                        <li><a href="faqs.html">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Innovation District, Creative City</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> hello@cboi.org</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CBOI - Council and Board of Innovation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        // Enhanced Digital Transformation Page Animations
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animated Counter for Stats
+            function animateCounter(element) {
+                const finalValue = parseFloat(element.getAttribute('data-count'));
+                const duration = 2000;
+                const frameDuration = 1000 / 60;
+                const totalFrames = Math.round(duration / frameDuration);
+                let frame = 0;
+                
+                const counter = setInterval(() => {
+                    frame++;
+                    const progress = frame / totalFrames;
+                    const currentValue = finalValue % 1 === 0 ? 
+                        Math.round(finalValue * progress) : 
+                        parseFloat((finalValue * progress).toFixed(1));
+                    
+                    element.textContent = currentValue + (element.getAttribute('data-count').includes('.') ? 'x' : '%');
+                    
+                    if (frame === totalFrames) {
+                        clearInterval(counter);
+                        element.classList.add('animated');
+                        setTimeout(() => {
+                            element.classList.remove('animated');
+                        }, 300);
+                    }
+                }, frameDuration);
+            }
+
+            // Intersection Observer for counters
+            const counterObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        animateCounter(entry.target);
+                        counterObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            // Initialize counters
+            document.querySelectorAll('.individual-metric-number[data-count]').forEach(counter => {
+                counterObserver.observe(counter);
+            });
+
+            document.querySelectorAll('.individual-service-stat .stat-number[data-count]').forEach(counter => {
+                counterObserver.observe(counter);
+            });
+
+            // Enhanced hover effects for technology cards
+            const capabilityCards = document.querySelectorAll('.individual-capability-card');
+            capabilityCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-10px) scale(1.02)';
+                    this.style.boxShadow = '0 20px 40px rgba(0, 0, 0, 0.15)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                    this.style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.05)';
+                });
+            });
+
+            // Enhanced sidebar card interactions
+            const sidebarCards = document.querySelectorAll('.individual-sidebar-card');
+            sidebarCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+
+            // Video error handling
+            const video = document.getElementById('digital-video');
+            if (video) {
+                video.addEventListener('error', function() {
+                    console.log('Video failed to load');
+                    const hero = document.querySelector('.individual-service-hero');
+                    hero.style.background = 'linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%)';
+                });
+            }
+
+            // Enhanced tool tag interactions
+            const toolTags = document.querySelectorAll('.individual-tool-tag');
+            toolTags.forEach(tag => {
+                tag.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-2px)';
+                    this.style.boxShadow = '0 5px 15px rgba(63, 81, 181, 0.2)';
+                });
+                
+                tag.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                    this.style.boxShadow = 'none';
+                });
+            });
+
+            // Enhanced feature item interactions
+            const featureItems = document.querySelectorAll('.individual-feature-item');
+            featureItems.forEach(item => {
+                item.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateX(5px)';
+                    this.style.background = 'rgba(63, 81, 181, 0.1)';
+                });
+                
+                item.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateX(0)';
+                    this.style.background = 'var(--background)';
+                });
+            });
+
+            // Add floating animation to capability icons
+            const capabilityIcons = document.querySelectorAll('.individual-capability-icon');
+            capabilityIcons.forEach(icon => {
+                icon.style.transition = 'all 0.3s ease';
+                icon.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.1) rotate(5deg)';
+                });
+                
+                icon.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1) rotate(0)';
+                });
+            });
+
+            console.log('Enhanced Digital Transformation page animations loaded successfully!');
+        });
+    </script>
+</body>
+</html>

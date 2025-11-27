@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs - CBOI</title>
+    <link rel="shortcut icon" href="../assets/images/logo.svg" type="image/x-icon">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/colors-enhance.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@300;400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Progress -->
+    <div class="loading-progress minimal" id="loadingProgress">
+        <div class="loading-container">
+            <div class="loading-brand">
+                <div class="loading-logo">
+                    <img src="../assets/images/logo.svg" alt="CBOI Logo">
+                </div>
+                <span class="loading-name">CBOI</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html">
+                    <span class="logo-icon"><img src="../assets/images/logo.svg" alt="logo"></span>
+                    <span>CBOI</span>
+                </a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <div class="nav-dropdown">
+                    <a href="services.html" class="nav-link dropdown-toggle">
+                        Services <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="ideation-strategy.html" class="dropdown-link">Ideation & Strategy</a>
+                        <a href="design-innovation.html" class="dropdown-link">Design Innovation</a>
+                        <a href="digital-transformation.html" class="dropdown-link">Digital Transformation</a>
+                        <a href="innovation-workshops.html" class="dropdown-link">Innovation Workshops</a>
+                    </div>
+                </div>
+                <div class="nav-dropdown">
+                    <a href="about.html" class="nav-link active dropdown-toggle">
+                        Company <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="about.html" class="dropdown-link">About Us</a>
+                        <a href="team.html" class="dropdown-link">Our Team</a>
+                        <a href="case-study.html" class="dropdown-link active">Case Studies</a>
+                        <a href="faqs.html" class="dropdown-link">FAQs</a>
+                    </div>
+                </div>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="contact.html" class="btn btn-nav">Get Started</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- FAQs Hero Section with Enhanced Background -->
+    <section class="faqs-hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="faqs-hero-content">
+                <h1 class="faqs-title" data-aos="fade-up" data-aos-delay="200">Frequently Asked Questions</h1>
+                <p class="faqs-subtitle" data-aos="fade-up" data-aos-delay="400">Find answers to common questions about our services, processes, and working with CBOI</p>
+                <div class="search-box" data-aos="fade-up" data-aos-delay="600">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="faq-search" placeholder="Search questions...">
+                    <button class="search-btn btn-pulse">Search</button>
+                </div>
+                <div class="quick-stats" data-aos="fade-up" data-aos-delay="800">
+                    <div class="quick-stat" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="stat-number" data-count="50">50+</div>
+                        <div class="stat-label">Questions Answered</div>
+                    </div>
+                    <div class="quick-stat" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="stat-number">24h</div>
+                        <div class="stat-label">Average Response Time</div>
+                    </div>
+                    <div class="quick-stat" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="stat-number" data-count="98">98%</div>
+                        <div class="stat-label">Satisfaction Rate</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- FAQs Navigation -->
+    <section class="faqs-nav-section">
+        <div class="container">
+            <div class="faqs-categories" data-aos="fade-up">
+                <button class="category-btn active" data-category="all">All Questions</button>
+                <button class="category-btn" data-category="general">General</button>
+                <button class="category-btn" data-category="services">Services</button>
+                <button class="category-btn" data-category="process">Process</button>
+                <button class="category-btn" data-category="pricing">Pricing</button>
+                <button class="category-btn" data-category="support">Support</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main FAQs Section -->
+    <section class="section main-faqs">
+        <div class="container">
+            <!-- General Questions -->
+            <div class="faq-category" data-category="general">
+                <div class="category-header" data-aos="fade-up">
+                    <div class="category-icon">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <h2>General Questions</h2>
+                    <p>Basic information about CBOI and our approach to innovation</p>
+                </div>
+                <div class="faq-items">
+                    <div class="faq-item" data-aos="fade-right" data-aos-delay="200" data-categories="general">
+                        <div class="faq-question">
+                            <h3>What does CBOI stand for and what do you do?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>CBOI stands for Council and Board of Innovation. We are a global innovation consultancy that helps organizations transform their ideas into impactful realities through strategic innovation, digital transformation, and creative problem-solving.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-aos="fade-right" data-aos-delay="300" data-categories="general">
+                        <div class="faq-question">
+                            <h3>How long has CBOI been in business?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We were founded in 2010 and have been driving innovation for over 13 years. In that time, we've completed 150+ projects across 18 countries, helping organizations of all sizes achieve their innovation goals.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-aos="fade-right" data-aos-delay="400" data-categories="general">
+                        <div class="faq-question">
+                            <h3>What industries do you work with?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We work across all industries including technology, healthcare, finance, retail, manufacturing, education, and non-profit. Our innovation methodologies are adaptable to any sector and can be customized to address industry-specific challenges.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-aos="fade-right" data-aos-delay="500" data-categories="general">
+                        <div class="faq-question">
+                            <h3>Do you work with startups or only established companies?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We work with organizations of all sizes - from startups to Fortune 500 companies. We have special programs and flexible engagement models designed specifically for startups and growing businesses, as well as enterprise-level solutions for larger organizations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Services Questions -->
+            <div class="faq-category" data-category="services">
+                <div class="category-header" data-aos="fade-up">
+                    <div class="category-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h2>Services & Solutions</h2>
+                    <p>Learn about our innovation services and how they can help your organization</p>
+                </div>
+                <div class="faq-items">
+                    <div class="faq-item" data-aos="fade-left" data-aos-delay="200" data-categories="services">
+                        <div class="faq-question">
+                            <h3>What types of innovation services do you offer?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Our core services include:</p>
+                            <ul>
+                                <li><strong>Ideation & Strategy:</strong> Brainstorming sessions and innovation roadmaps</li>
+                                <li><strong>Design Innovation:</strong> Human-centered design and product development</li>
+                                <li><strong>Digital Transformation:</strong> Technology modernization and digital strategy</li>
+                                <li><strong>AI & Automation:</strong> Intelligent systems and process automation</li>
+                                <li><strong>Innovation Workshops:</strong> Hands-on training and capability building</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-aos="fade-left" data-aos-delay="300" data-categories="services">
+                        <div class="faq-question">
+                            <h3>Can you help with specific technology implementations?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! While we focus on strategic innovation, we also provide technical implementation support for technologies like AI/ML, cloud platforms, IoT, blockchain, and custom software development. We work with your technical team or provide our own experts as needed.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-aos="fade-left" data-aos-delay="400" data-categories="services">
+                        <div class="faq-question">
+                            <h3>Do you offer ongoing support after project completion?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolutely. We offer various ongoing support models including innovation coaching, quarterly strategy reviews, and dedicated innovation partnership programs. Our goal is to build your internal capabilities for sustained innovation.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-aos="fade-left" data-aos-delay="500" data-categories="services">
+                        <div class="faq-question">
+                            <h3>Can you work with our existing innovation team?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, we often work as an extension of existing innovation teams. We can provide specialized expertise, fresh perspectives, and help scale your innovation efforts. We focus on knowledge transfer and capability building throughout our engagement.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Process Questions -->
+            <div class="faq-category" data-category="process">
+                <div class="category-header" data-aos="fade-up">
+                    <div class="category-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h2>Process & Engagement</h2>
+                    <p>Understand how we work and what to expect when partnering with us</p>
+                </div>
+                <div class="faq-items">
+                    <div class="faq-item" data-aos="zoom-in" data-aos-delay="200" data-categories="process">
+                        <div class="faq-question">
+                            <h3>What's your typical project timeline?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Project timelines vary based on complexity:</p>
+                            <ul>
+                                <li><strong>Discovery Phase:</strong> 2-4 weeks</li>
+                                <li><strong>Strategy Development:</strong> 4-6 weeks</li>
+                                <li><strong>Implementation:</strong> 8-16 weeks</li>
+                                <li><strong>Full Innovation Projects:</strong> 12-24 weeks</li>
+                            </ul>
+                            <p>We provide detailed timelines during our initial consultation.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-aos="zoom-in" data-aos-delay="300" data-categories="process">
+                        <div class="faq-question">
+                            <h3>How quickly can you start a project?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We can typically begin discovery sessions within 48 hours of initial contact. Full project kickoff usually occurs within 1-2 weeks, depending on project complexity and your team's availability. For urgent needs, we offer expedited startup options.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-aos="zoom-in" data-aos-delay="400" data-categories="process">
+                        <div class="faq-question">
+                            <h3>What does the onboarding process look like?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Our onboarding process includes:</p>
+                            <ol>
+                                <li>Initial consultation and needs assessment</li>
+                                <li>Project scoping and proposal development</li>
+                                <li>Team introduction and kickoff workshop</li>
+                                <li>Stakeholder interviews and data collection</li>
+                                <li>Detailed project plan and milestone setting</li>
+                            </ol>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-aos="zoom-in" data-aos-delay="500" data-categories="process">
+                        <div class="faq-question">
+                            <h3>How do you measure project success?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We establish clear success metrics at the beginning of each project, which may include:</p>
+                            <ul>
+                                <li>ROI and business impact metrics</li>
+                                <li>Innovation capability improvements</li>
+                                <li>Time-to-market reductions</li>
+                                <li>Customer satisfaction increases</li>
+                                <li>Internal team capability development</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pricing Questions -->
+            <div class="faq-category" data-category="pricing">
+                <div class="category-header" data-aos="fade-up">
+                    <div class="category-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h2>Pricing & Investment</h2>
+                    <p>Understand our pricing models and investment requirements</p>
+                </div>
+                <div class="faq-items">
+                    <div class="faq-item" data-aos="flip-left" data-aos-delay="200" data-categories="pricing">
+                        <div class="faq-question">
+                            <h3>What are your pricing models?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We offer flexible pricing models to suit different needs:</p>
+                            <ul>
+                                <li><strong>Project-based:</strong> Fixed price for defined scope</li>
+                                <li><strong>Retainer:</strong> Monthly engagement for ongoing support</li>
+                                <li><strong>Success-based:</strong> Performance-linked pricing</li>
+                                <li><strong>Hybrid:</strong> Combination of fixed and variable components</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-aos="flip-left" data-aos-delay="300" data-categories="pricing">
+                        <div class="faq-question">
+                            <h3>What's the typical investment range for innovation projects?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Project investments typically range from $50,000 for focused initiatives to $500,000+ for comprehensive transformation programs. The exact investment depends on project scope, duration, and complexity. We provide detailed proposals after understanding your specific needs.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-aos="flip-left" data-aos-delay="400" data-categories="pricing">
+                        <div class="faq-question">
+                            <h3>Do you offer payment plans or financing options?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, we offer flexible payment options including:</p>
+                            <ul>
+                                <li>Milestone-based payments</li>
+                                <li>Quarterly payment plans</li>
+                                <li>Success-based fee structures</li>
+                                <li>Startup-friendly terms for qualifying businesses</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-aos="flip-left" data-aos-delay="500" data-categories="pricing">
+                        <div class="faq-question">
+                            <h3>Are there any hidden costs or additional fees?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>No, we believe in complete transparency. All costs are clearly outlined in our proposals, and we discuss any potential additional expenses upfront. If scope changes occur during the project, we communicate cost implications immediately and seek approval before proceeding.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Support Questions -->
+            <div class="faq-category" data-category="support">
+                <div class="category-header" data-aos="fade-up">
+                    <div class="category-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h2>Support & Communication</h2>
+                    <p>Learn about our support systems and communication practices</p>
+                </div>
+                <div class="faq-items">
+                    <div class="faq-item" data-aos="flip-right" data-aos-delay="200" data-categories="support">
+                        <div class="faq-question">
+                            <h3>What's your typical response time for support requests?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Our standard response times are:</p>
+                            <ul>
+                                <li><strong>Urgent issues:</strong> Within 2 hours</li>
+                                <li><strong>General support:</strong> Within 4 business hours</li>
+                                <li><strong>Strategic questions:</strong> Within 24 hours</li>
+                                <li><strong>New project inquiries:</strong> Within 2 business hours</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-aos="flip-right" data-aos-delay="300" data-categories="support">
+                        <div class="faq-question">
+                            <h3>How do you communicate project progress?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We maintain transparent communication through:</p>
+                            <ul>
+                                <li>Weekly status reports and meetings</li>
+                                <li>Real-time project dashboards</li>
+                                <li>Regular stakeholder check-ins</li>
+                                <li>Dedicated Slack/Teams channels</li>
+                                <li>Monthly executive summaries</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-aos="flip-right" data-aos-delay="400" data-categories="support">
+                        <div class="faq-question">
+                            <h3>Do you provide 24/7 support?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We offer 24/7 emergency support for critical issues affecting live implementations. For general support and strategic guidance, we operate during business hours with extended coverage for different time zones. Our innovation hotline is available for urgent client needs.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-aos="flip-right" data-aos-delay="500" data-categories="support">
+                        <div class="faq-question">
+                            <h3>What happens if we're not satisfied with the results?</h3>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Client satisfaction is our top priority. If you're not satisfied, we'll work closely with you to understand the concerns and develop a resolution plan. This may include additional work at no extra cost, project scope adjustments, or other remedies to ensure you achieve your desired outcomes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Still Have Questions Section -->
+    <section class="section questions-cta enhanced-cta">
+        <div class="container">
+            <div class="cta-card" data-aos="zoom-in">
+                <div class="cta-content">
+                    <h2>Still Have Questions?</h2>
+                    <p>Can't find what you're looking for? Our innovation experts are here to help you get the answers you need.</p>
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn btn-primary btn-pulse">
+                            <i class="fas fa-envelope"></i> Contact Us
+                        </a>
+                        <a href="tel:+15551234567" class="btn btn-secondary btn-pulse">
+                            <i class="fas fa-phone"></i> Call Now
+                        </a>
+                    </div>
+                </div>
+                <div class="cta-image">
+                    <div class="support-illustration">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon"><img src="../assets/images/logo-white.svg" alt="CBOI Logo"></span>
+                        <span>CBOI</span>
+                    </div>
+                    <p>Council and Board of Innovation - Transforming visionary ideas into impactful realities through creative innovation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Ideation & Strategy</a></li>
+                        <li><a href="services.html">Design Innovation</a></li>
+                        <li><a href="services.html">Digital Transformation</a></li>
+                        <li><a href="services.html">Innovation Workshops</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="gallery.html">Case Studies</a></li>
+                        <li><a href="faqs.html">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Innovation District, Creative City</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> hello@cboi.org</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CBOI - Council and Board of Innovation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        // Enhanced FAQs Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animated Counter for Stats
+            function animateCounter(element) {
+                const finalValue = parseInt(element.getAttribute('data-count'));
+                const duration = 2000;
+                const frameDuration = 1000 / 60;
+                const totalFrames = Math.round(duration / frameDuration);
+                let frame = 0;
+                
+                const counter = setInterval(() => {
+                    frame++;
+                    const progress = frame / totalFrames;
+                    const currentValue = Math.round(finalValue * progress);
+                    
+                    element.textContent = currentValue + (element.getAttribute('data-count') === '50' ? '+' : '%');
+                    
+                    if (frame === totalFrames) {
+                        clearInterval(counter);
+                        element.classList.add('animated');
+                        setTimeout(() => {
+                            element.classList.remove('animated');
+                        }, 300);
+                    }
+                }, frameDuration);
+            }
+
+            // Initialize counters
+            document.querySelectorAll('.quick-stat .stat-number[data-count]').forEach(counter => {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            animateCounter(entry.target);
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.5 });
+                observer.observe(counter);
+            });
+
+            // FAQ Toggle Functionality
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', () => {
+                    const faqItem = question.parentElement;
+                    const answer = faqItem.querySelector('.faq-answer');
+                    const icon = question.querySelector('i');
+                    
+                    // Close all other FAQs in the same category
+                    const category = faqItem.closest('.faq-category');
+                    const otherFaqs = category.querySelectorAll('.faq-item');
+                    otherFaqs.forEach(otherFaq => {
+                        if (otherFaq !== faqItem && otherFaq.classList.contains('active')) {
+                            otherFaq.classList.remove('active');
+                            otherFaq.querySelector('.faq-answer').style.maxHeight = '0';
+                            otherFaq.querySelector('i').classList.remove('fa-minus');
+                            otherFaq.querySelector('i').classList.add('fa-plus');
+                        }
+                    });
+                    
+                    // Toggle current FAQ
+                    faqItem.classList.toggle('active');
+                    
+                    // Toggle icon and animation
+                    if (faqItem.classList.contains('active')) {
+                        icon.classList.remove('fa-plus');
+                        icon.classList.add('fa-minus');
+                        answer.style.maxHeight = answer.scrollHeight + 'px';
+                        
+                        // Add subtle animation
+                        faqItem.style.transform = 'translateY(-5px)';
+                        setTimeout(() => {
+                            faqItem.style.transform = 'translateY(0)';
+                        }, 300);
+                    } else {
+                        icon.classList.remove('fa-minus');
+                        icon.classList.add('fa-plus');
+                        answer.style.maxHeight = '0';
+                    }
+                });
+            });
+
+            // Enhanced hover effects for FAQ items
+            faqQuestions.forEach(question => {
+                question.addEventListener('mouseenter', function() {
+                    this.parentElement.style.transform = 'translateX(5px)';
+                    this.style.cursor = 'pointer';
+                });
+                
+                question.addEventListener('mouseleave', function() {
+                    if (!this.parentElement.classList.contains('active')) {
+                        this.parentElement.style.transform = 'translateX(0)';
+                    }
+                });
+            });
+
+            // Category Filtering
+            const categoryBtns = document.querySelectorAll('.category-btn');
+            const faqCategories = document.querySelectorAll('.faq-category');
+            const faqItems = document.querySelectorAll('.faq-item');
+
+            categoryBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Update active button
+                    categoryBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    
+                    const category = btn.dataset.category;
+                    
+                    // Show/hide categories and items
+                    faqCategories.forEach(cat => {
+                        if (category === 'all' || cat.dataset.category === category) {
+                            cat.style.display = 'block';
+                            // Animate in
+                            setTimeout(() => {
+                                cat.style.opacity = '1';
+                                cat.style.transform = 'translateY(0)';
+                            }, 100);
+                        } else {
+                            cat.style.opacity = '0';
+                            cat.style.transform = 'translateY(20px)';
+                            setTimeout(() => {
+                                cat.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+
+            // Enhanced category button interactions
+            categoryBtns.forEach(btn => {
+                btn.addEventListener('mouseenter', function() {
+                    if (!this.classList.contains('active')) {
+                        this.style.transform = 'translateY(-2px)';
+                        this.style.boxShadow = '0 5px 15px rgba(0, 0, 0, 0.1)';
+                    }
+                });
+                
+                btn.addEventListener('mouseleave', function() {
+                    if (!this.classList.contains('active')) {
+                        this.style.transform = 'translateY(0)';
+                        this.style.boxShadow = 'none';
+                    }
+                });
+            });
+
+            // Search Functionality
+            const searchInput = document.getElementById('faq-search');
+            const searchBtn = document.querySelector('.search-btn');
+
+            function performSearch() {
+                const searchTerm = searchInput.value.toLowerCase().trim();
+                
+                if (searchTerm === '') {
+                    // Show all if search is empty
+                    faqItems.forEach(item => {
+                        item.style.display = 'block';
+                        item.style.opacity = '1';
+                    });
+                    // Show all categories
+                    faqCategories.forEach(cat => {
+                        cat.style.display = 'block';
+                        cat.style.opacity = '1';
+                    });
+                    return;
+                }
+
+                let foundResults = false;
+                
+                faqItems.forEach(item => {
+                    const question = item.querySelector('h3').textContent.toLowerCase();
+                    const answer = item.querySelector('.faq-answer p').textContent.toLowerCase();
+                    
+                    if (question.includes(searchTerm) || answer.includes(searchTerm)) {
+                        item.style.display = 'block';
+                        item.style.opacity = '1';
+                        foundResults = true;
+                        
+                        // Auto-expand matching FAQs
+                        if (!item.classList.contains('active')) {
+                            item.classList.add('active');
+                            const answerEl = item.querySelector('.faq-answer');
+                            const icon = item.querySelector('i');
+                            icon.classList.remove('fa-plus');
+                            icon.classList.add('fa-minus');
+                            answerEl.style.maxHeight = answerEl.scrollHeight + 'px';
+                        }
+                    } else {
+                        item.style.opacity = '0.3';
+                    }
+                });
+
+                // Show no results message
+                const existingNoResults = document.querySelector('.no-results');
+                if (existingNoResults) {
+                    existingNoResults.remove();
+                }
+
+                if (!foundResults) {
+                    const noResults = document.createElement('div');
+                    noResults.className = 'no-results';
+                    noResults.setAttribute('data-aos', 'zoom-in');
+                    noResults.innerHTML = `
+                        <div class="no-results-content">
+                            <i class="fas fa-search"></i>
+                            <h3>No results found</h3>
+                            <p>Try different keywords or browse the categories above</p>
+                        </div>
+                    `;
+                    document.querySelector('.main-faqs .container').appendChild(noResults);
+                    AOS.refresh(); // Refresh AOS for new element
+                }
+            }
+
+            searchBtn.addEventListener('click', performSearch);
+            searchInput.addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') {
+                    performSearch();
+                }
+            });
+
+            // Enhanced search box interactions
+            searchInput.addEventListener('focus', function() {
+                this.parentElement.style.transform = 'scale(1.02)';
+                this.parentElement.style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.1)';
+            });
+            
+            searchInput.addEventListener('blur', function() {
+                this.parentElement.style.transform = 'scale(1)';
+                this.parentElement.style.boxShadow = '0 5px 15px rgba(0, 0, 0, 0.05)';
+            });
+
+            // Auto-expand first FAQ in each category on page load
+            setTimeout(() => {
+                faqCategories.forEach(category => {
+                    const firstFaq = category.querySelector('.faq-item');
+                    if (firstFaq && !firstFaq.classList.contains('active')) {
+                        firstFaq.classList.add('active');
+                        const answer = firstFaq.querySelector('.faq-answer');
+                        const icon = firstFaq.querySelector('i');
+                        icon.classList.remove('fa-plus');
+                        icon.classList.add('fa-minus');
+                        answer.style.maxHeight = answer.scrollHeight + 'px';
+                    }
+                });
+            }, 1000);
+
+            console.log('Enhanced FAQs page animations loaded successfully!');
+        });
+    </script>
+</body>
+</html>

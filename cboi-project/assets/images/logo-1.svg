@@ -1,0 +1,14 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28" width="28" height="28">
+	<defs>
+		<image  width="19" height="25" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAAZCAMAAADkFeWYAAAAAXNSR0IB2cksfwAAANJQTFRFAFaVgavKm73WutHitc7ggqzLgazLp8XaQFK2P1G1k6jUgazLk7fSQlS2mq/WqsfcgpXOgKvKnr/XVmi+jrTQQFK1iLDOgqzLQlO2mbzVpMPZa33GjbPQmLrUj6PSlqvVlLjTQ1W3ornan8DXmLvUnL7WQVO2qsPcV2i+q8fch6/NjrTQqMbbv9XljbPQTF66j6PTkLXRqsfchJfPYXPC/P3++vz9q8fcgavLjLPPoMDYdIbJeYvLibHOkLXRi7LPg63MSFq4lrrTboDGl7rUirLPrzfnkgAAAEZ0Uk5TAAiW3NUWDrn//+kMdP/kA/MGnv1c/zwQ/4+x+lmI7Oh8/9uji5n/0/0GM1+841f+7WfA8vz//8IKVKb49kFlTx3+g/mESqn+XsgAAADzSURBVHicZdHfS0IxFMDx7xG6VgiGP+mWZYEW9SS+qFGE/3YiSFD5EtKL9MPol2giiNDFMB/adVbbbTC2fdg5Z5wJiyH++NJbLc6cPAyLyIwlGWNYKAxhGWFYbAKrnx6GJTw/eIBhaT/PWg/TXJUn1sU0J6TC42+WZYaQfMGybZU8/WTbTp/IbGTbsrD+iG0r4Hb+28ZDwJIfbN4HLP/K1m3A9p/JdD3bdnv+I9t/kkhJ9l11ZTzVZyenun0j0ewdey0oiP4SuVJ9KbcoXMDRtbpXlHPmPT1pHzQ4bUJJ6rqGmsfNKdXLitR+6i7WQ/fst/I35Ew2RMTHqhYAAAAASUVORK5CYII="/>
+		<image  width="24" height="28" id="img2" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAcCAMAAABMOI/cAAAAAXNSR0IB2cksfwAAAWtQTFRFAFaVi7LPWWq/orjZmbvUgKvKgavLP1G1U2S9n8DXgKvKirHOcoPIirLPgqzLR1i4k7fSh7DNrsndiJrQQFK2krfSkrfS7fP4kLbRha7MQVO2T2C7hK3MlbnTQlS2ip3RpMPZpbzblLjTjrTQWGm+Q1S2ibHOhZfPrsrdgazLWWu/kbbRkaTTpcTah6/Nhq/NgazLlrnTq8PdlbnTnr/Xg63MRVe3rsfeSVu5nb7WkaTUnb7WosHYUmO8jLPPgqzLTV66p8XaUWK8Tl+7ha7Mo8LZS1y5qMXbocHYo8LZgavKk6bUmbzVgZLNhq7NV2i+h7DNma3WjrTQlLjSnLHXkLXRjJ/SibHOlKjVlajUqMbbiLDOgqzLjZ/SqsPcydvokqbUqsfcqMXbnb7WhK7Mb4HHVme+Slu5RVa3ibHOn7/Xg63LmK3WocDYj7XQRFa3mLrUg5XOjLPPSFm5jrTQmbvVpsTamrzVj7XRlTfoxQAAAHl0Uk5TAE/+4owECv/+owJG+koU/3Q3x/X/c3D+aCj//yF9//Sw3nxf/v8/9cgO/m7wtDUxDIHVf54d/8//nfCcqv9SFv+5//8mrv+7qa8I74/3LP447F156GfzQe7tvD4S8tbs78C6XyP7/v//Q6Ib66di/4j2VP9cjrWSZIlnrCIAAAGJSURBVHicZZHbK0RRGMXXUu5RDEJoXEMuk/AgMQlpJA+SlBclCflTpDx4kEJ5ILc8DKKkeCGNIeV+FzKDIjSEvc+Zy5bvYa9vr98+Z39nHcJXlPXp2SgggBp8+wdCv+TqzxcVhH+4EPyttUF89oEIPgKGV30TxgcPiCHvEEen+/EoXusgkbwAjLfe2+LPNJDydZ9wgpD4Ky9IcjwJkHH/YTwQ+EYZMHmfyOIJ0vaAnCMFJB4TuYfwF+PkOZwKQCZNDw5k24CCPdVHDgt38Rn0hiLafW5YqkimZAuF60Dpps8v1tKsWI+K3obJsOb1Y9Md7+dlrF41LwI1Kx7bkD9v4TKqWGc3zQH1C24/PW3WEmgFatnASaBxTrfrOQ5L+IxIS3x55TLQPC3cmlCOAS2cEH3TqBaiKV+OMSTbNo5Kcf2of1BUhnlESt0k/oLGyGEprRz4CzqXLjWVESmgi4N6094PFfTYNjTtYB9UYHTpsXeyFwqIMFuldJ/6TbkPukF5EWkr4I7V++Zf2sBj5lM4h9QAAAAASUVORK5CYII="/>
+	</defs>
+	<style>
+	</style>
+	<g>
+		<g>
+			<use  href="#img1" x="0" y="0"/>
+			<use  href="#img2" x="4" y="0"/>
+		</g>
+	</g>
+</svg>

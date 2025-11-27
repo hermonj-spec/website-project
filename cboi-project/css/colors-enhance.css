@@ -1,0 +1,309 @@
+/* Enhanced Color Scheme for CBOI */
+:root {
+    --primary: #0F1C3F;
+    /* Deep Navy - trust & authority */
+    --secondary: #0086d4;
+    /* Vibrant Teal - innovation & energy */
+    --accent: #FF6F61;
+    /* Coral - for important CTAs */
+    --background: #F8F9FA;
+    /* Warm light gray */
+    --text: #2E2E2E;
+    /* Near-black */
+    --text-light: #666666;
+    /* Medium gray */
+    --white: #FFFFFF;
+    /* Pure white */
+    --gray-light: #E9ECEF;
+    /* Light gray */
+    --transition: all 0.3s ease;
+}
+
+/* Global Improvements */
+body {
+    background-color: var(--background);
+    color: var(--text);
+}
+
+/* Navigation - More Sophisticated */
+.navbar {
+    background: var(--primary) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-logo a {
+    color: var(--white);
+    font-weight: 600;
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.9) !important;
+    transition: var(--transition);
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--secondary) !important;
+}
+
+.btn-nav {
+    background: var(--secondary);
+    border-color: var(--secondary);
+    color: var(--white);
+}
+
+.btn-nav:hover {
+    background: #00a9bb;
+    border-color: #00a9bb;
+    transform: translateY(-1px);
+}
+
+/* Hero Section - More Impactful */
+.hero {
+    background: linear-gradient(135deg, var(--primary) 0%, rgba(26, 45, 90, 0.9) 100%);
+}
+
+.hero-title .highlight {
+    color: var(--secondary);
+    /* text-shadow: 0 0 20px rgba(0, 193, 212, 0.3); */
+}
+
+.btn-primary {
+    background-color: var(--secondary);
+    border-color: var(--secondary);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background-color: #00a9bb;
+    border-color: #00a9bb;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 193, 212, 0.3);
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 2px solid var(--white);
+    color: var(--white);
+}
+
+.btn-secondary:hover {
+    background: var(--white);
+    color: var(--primary);
+}
+
+/* Hero Elements */
+.element {
+    background: linear-gradient(135deg, var(--secondary), #0095a8);
+    color: var(--white);
+    /* box-shadow: 0 8px 25px rgba(0, 193, 212, 0.3); */
+}
+
+.hero-shape {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+}
+
+/* Clients Section */
+.clients {
+    background: var(--white);
+    border-bottom: 1px solid var(--gray-light);
+}
+
+.client-logo {
+    color: var(--primary);
+    font-weight: 600;
+    border: 1px solid var(--gray-light);
+    transition: var(--transition);
+}
+
+.client-logo:hover {
+    border-color: var(--secondary);
+    color: var(--secondary);
+    transform: translateY(-2px);
+}
+
+/* Services Cards */
+.service-card {
+    background: var(--white);
+    border: 1px solid var(--gray-light);
+    transition: var(--transition);
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--secondary);
+    box-shadow: 0 10px 30px rgba(15, 28, 63, 0.1);
+}
+
+.service-icon {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: var(--white);
+}
+
+.service-link {
+    color: var(--secondary);
+    font-weight: 600;
+}
+
+.service-link:hover {
+    color: var(--primary);
+}
+
+/* Process Section */
+.process-step {
+    border-left: 3px solid var(--secondary);
+}
+
+.step-number {
+    background: var(--secondary);
+    color: var(--white);
+}
+
+.step-content h3 {
+    color: var(--primary);
+}
+
+/* Featured Work */
+.work-item {
+    background: var(--white);
+    border: 1px solid var(--gray-light);
+    transition: var(--transition);
+}
+
+.work-item:hover {
+    transform: translateY(-5px);
+    border-color: var(--secondary);
+    box-shadow: 0 10px 30px rgba(15, 28, 63, 0.1);
+}
+
+.image-overlay {
+    background: linear-gradient(135deg, rgba(15, 28, 63, 0.9), rgba(0, 193, 212, 0.8));
+}
+
+.btn-outline {
+    border: 2px solid var(--white);
+    color: var(--white);
+}
+
+.btn-outline:hover {
+    background: var(--white);
+    color: var(--primary);
+}
+
+/* Testimonials */
+.testimonial-card {
+    background: var(--white);
+    border: 1px solid var(--gray-light);
+    transition: var(--transition);
+}
+
+.testimonial-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--secondary);
+    box-shadow: 0 8px 25px rgba(15, 28, 63, 0.1);
+}
+
+.testimonial-content p {
+    color: var(--text);
+}
+
+.author-info h4 {
+    color: var(--primary);
+}
+
+/* CTA Section */
+.cta {
+    /* background: linear-gradient(135deg, var(--primary) 0%, #1a2d5a 100%); */
+    color: var(--white);
+}
+
+/* Footer */
+.footer {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.footer-logo {
+    color: var(--white);
+}
+
+.footer-col h4 {
+    color: var(--secondary);
+}
+
+.footer-col a {
+    color: rgba(255, 255, 255, 0.8);
+    transition: var(--transition);
+}
+
+.footer-col a:hover {
+    color: var(--secondary);
+}
+
+.social-links a {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--white);
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    background: var(--secondary);
+    transform: translateY(-2px);
+}
+
+/* Stats Enhancement */
+.stat-number {
+    color: var(--secondary);
+    font-weight: 700;
+}
+
+.stat-label {
+    color: var(--text-light);
+}
+
+/* Section Headers */
+.section-title {
+    color: var(--primary);
+}
+
+.section-subtitle {
+    color: var(--text-light);
+}
+
+/* Loading Screen */
+.loading-progress {
+    background: var(--primary);
+}
+
+.progress-fill {
+    background: var(--secondary);
+}
+
+/* Mobile Optimizations */
+@media (max-width: 768px) {
+    .nav-menu {
+        background: var(--primary);
+    }
+    
+    .hero-buttons .btn {
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+}
+
+/* Animation Updates */
+@keyframes morph {
+    0%, 100% { 
+        border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+    }
+    25% { 
+        border-radius: 58% 42% 75% 25% / 76% 46% 54% 24%;
+    }
+    50% { 
+        border-radius: 50% 50% 33% 67% / 55% 27% 73% 45%;
+    }
+    75% { 
+        border-radius: 33% 67% 58% 42% / 63% 68% 32% 37%;
+    }
+}

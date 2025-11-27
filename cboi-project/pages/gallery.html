@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Gallery - CBOI</title>
+    <link rel="shortcut icon" href="../assets/images/logo.svg" type="image/x-icon">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/colors-enhance.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@300;400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Progress -->
+    <div class="loading-progress minimal" id="loadingProgress">
+        <div class="loading-container">
+            <div class="loading-brand">
+                <div class="loading-logo">
+                    <img src="../assets/images/logo.svg" alt="CBOI Logo">
+                </div>
+                <span class="loading-name">CBOI</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html">
+                    <span class="logo-icon"><img src="../assets/images/logo.svg" alt="logo"></span>
+                    <span>CBOI</span>
+                </a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <div class="nav-dropdown">
+                    <a href="services.html" class="nav-link dropdown-toggle">
+                        Services <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="ideation-strategy.html" class="dropdown-link">Ideation & Strategy</a>
+                        <a href="design-innovation.html" class="dropdown-link">Design Innovation</a>
+                        <a href="digital-transformation.html" class="dropdown-link">Digital Transformation</a>
+                        <a href="innovation-workshops.html" class="dropdown-link">Innovation Workshops</a>
+                    </div>
+                </div>
+                <div class="nav-dropdown">
+                    <a href="about.html" class="nav-link dropdown-toggle">
+                        Company <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="about.html" class="dropdown-link">About Us</a>
+                        <a href="team.html" class="dropdown-link">Our Team</a>
+                        <a href="case-study.html" class="dropdown-link">Case Studies</a>
+                        <a href="faqs.html" class="dropdown-link">FAQs</a>
+                    </div>
+                </div>
+                <a href="gallery.html" class="nav-link active">Gallery</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="contact.html" class="btn btn-nav">Get Started</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Gallery Hero Section with Enhanced Background -->
+    <section class="gallery-hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="gallery-hero-content">
+                <h1 class="gallery-title" data-aos="fade-up" data-aos-delay="200">Innovation in Action</h1>
+                <p class="gallery-subtitle" data-aos="fade-up" data-aos-delay="400">Explore our portfolio of transformative projects that showcase the power of strategic innovation and creative problem-solving.</p>
+                <div class="gallery-stats" data-aos="fade-up" data-aos-delay="600">
+                    <div class="gallery-stat" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="stat-number" data-count="150">150+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="gallery-stat" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="stat-number" data-count="42">42</div>
+                        <div class="stat-label">Industry Awards</div>
+                    </div>
+                    <div class="gallery-stat" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="stat-number" data-count="96">96%</div>
+                        <div class="stat-label">Client Satisfaction</div>
+                    </div>
+                    <div class="gallery-stat" data-aos="zoom-in" data-aos-delay="500">
+                        <div class="stat-number" data-count="18">18</div>
+                        <div class="stat-label">Countries Served</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section class="gallery-filters-section">
+        <div class="container">
+            <div class="gallery-filters" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="digital">Digital Transformation</button>
+                <button class="filter-btn" data-filter="ai">AI & Automation</button>
+                <button class="filter-btn" data-filter="design">Product Design</button>
+                <button class="filter-btn" data-filter="strategy">Innovation Strategy</button>
+                <button class="filter-btn" data-filter="sustainability">Sustainability</button>
+            </div>
+            <div class="search-box" data-aos="fade-up" data-aos-delay="200">
+                <i class="fas fa-search"></i>
+                <input type="text" id="gallery-search" placeholder="Search projects...">
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Gallery Grid -->
+    <section class="section main-gallery">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Project 1 -->
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200" data-categories="digital ai" data-search="ai banking finance digital transformation">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="AI-Powered Banking Platform">
+                            <div class="project-overlay">
+                                <div class="project-badge">Featured</div>
+                                <div class="project-actions">
+                                    <button class="action-btn view-details" data-project="1">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn expand-image">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-category">Digital Transformation</span>
+                                <span class="project-duration">6 months</span>
+                            </div>
+                            <h3 class="project-title">AI-Powered Banking Platform</h3>
+                            <p class="project-description">Revolutionized customer experience for a major financial institution through intelligent automation and personalized services.</p>
+                            <div class="project-stats">
+                                <div class="project-stat">
+                                    <span class="stat-value">45%</span>
+                                    <span class="stat-label">Cost Reduction</span>
+                                </div>
+                                <div class="project-stat">
+                                    <span class="stat-value">3.2x</span>
+                                    <span class="stat-label">Faster Processing</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300" data-categories="design strategy" data-search="healthcare product design mobile app">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Healthcare Mobile Platform">
+                            <div class="project-overlay">
+                                <div class="project-badge award">Award Winner</div>
+                                <div class="project-actions">
+                                    <button class="action-btn view-details" data-project="2">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn expand-image">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-category">Product Design</span>
+                                <span class="project-duration">8 months</span>
+                            </div>
+                            <h3 class="project-title">Healthcare Mobile Platform</h3>
+                            <p class="project-description">Designed and launched a patient-centric mobile platform that improved healthcare accessibility and engagement.</p>
+                            <div class="project-stats">
+                                <div class="project-stat">
+                                    <span class="stat-value">78%</span>
+                                    <span class="stat-label">User Adoption</span>
+                                </div>
+                                <div class="project-stat">
+                                    <span class="stat-value">4.8★</span>
+                                    <span class="stat-label">App Store Rating</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400" data-categories="sustainability strategy" data-search="sustainable packaging eco-friendly">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1648587456176-4969b0124b12?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c3VzdGFpbmFibGUlMjBwYWNrYWdpbmd8ZW58MHx8MHx8fDA%3D&fm=jpg&q=60&w=3000" alt="Sustainable Packaging Innovation">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <button class="action-btn view-details" data-project="3">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn expand-image">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-category">Sustainability</span>
+                                <span class="project-duration">4 months</span>
+                            </div>
+                            <h3 class="project-title">Sustainable Packaging Innovation</h3>
+                            <p class="project-description">Developed biodegradable packaging solutions that reduced environmental impact by 75% while maintaining product integrity.</p>
+                            <div class="project-stats">
+                                <div class="project-stat">
+                                    <span class="stat-value">75%</span>
+                                    <span class="stat-label">Waste Reduction</span>
+                                </div>
+                                <div class="project-stat">
+                                    <span class="stat-value">$2.3M</span>
+                                    <span class="stat-label">Annual Savings</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200" data-categories="ai digital" data-search="supply chain automation ai logistics">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Supply Chain Automation">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <button class="action-btn view-details" data-project="4">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn expand-image">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-category">AI & Automation</span>
+                                <span class="project-duration">10 months</span>
+                            </div>
+                            <h3 class="project-title">Intelligent Supply Chain Platform</h3>
+                            <p class="project-description">Implemented AI-driven supply chain optimization that reduced delivery times by 40% and improved inventory accuracy.</p>
+                            <div class="project-stats">
+                                <div class="project-stat">
+                                    <span class="stat-value">40%</span>
+                                    <span class="stat-label">Faster Delivery</span>
+                                </div>
+                                <div class="project-stat">
+                                    <span class="stat-value">99.2%</span>
+                                    <span class="stat-label">Inventory Accuracy</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300" data-categories="design strategy" data-search="retail customer experience ux design">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Retail Experience Transformation">
+                            <div class="project-overlay">
+                                <div class="project-badge">Featured</div>
+                                <div class="project-actions">
+                                    <button class="action-btn view-details" data-project="5">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn expand-image">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-category">Innovation Strategy</span>
+                                <span class="project-duration">12 months</span>
+                            </div>
+                            <h3 class="project-title">Retail Experience Transformation</h3>
+                            <p class="project-description">Redesigned the entire customer journey for a global retail chain, integrating digital and physical touchpoints.</p>
+                            <div class="project-stats">
+                                <div class="project-stat">
+                                    <span class="stat-value">32%</span>
+                                    <span class="stat-label">Sales Increase</span>
+                                </div>
+                                <div class="project-stat">
+                                    <span class="stat-value">4.5★</span>
+                                    <span class="stat-label">Customer Rating</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400" data-categories="sustainability digital" data-search="energy management smart grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Smart Energy Management">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <button class="action-btn view-details" data-project="6">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn expand-image">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-category">Sustainability</span>
+                                <span class="project-duration">9 months</span>
+                            </div>
+                            <h3 class="project-title">Smart Energy Management System</h3>
+                            <p class="project-description">Developed an IoT-based energy optimization platform that reduced consumption by 30% for commercial buildings.</p>
+                            <div class="project-stats">
+                                <div class="project-stat">
+                                    <span class="stat-value">30%</span>
+                                    <span class="stat-label">Energy Savings</span>
+                                </div>
+                                <div class="project-stat">
+                                    <span class="stat-value">$1.8M</span>
+                                    <span class="stat-label">Cost Reduction</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="load-more-section" data-aos="fade-up">
+                <button class="btn btn-outline btn-pulse" id="load-more">
+                    <i class="fas fa-plus"></i> Load More Projects
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section class="section case-studies">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up">Featured Case Studies</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">Deep dive into our most impactful innovation projects and their measurable results</p>
+            </div>
+            <div class="case-studies-grid">
+                <div class="case-study-card" data-aos="fade-right" data-aos-delay="200">
+                    <div class="case-study-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Financial Innovation Case Study">
+                    </div>
+                    <div class="case-study-content">
+                        <div class="case-study-header">
+                            <span class="case-study-category">Digital Transformation</span>
+                            <span class="case-study-duration">6 Months</span>
+                        </div>
+                        <h3>Transforming Banking with AI</h3>
+                        <p class="case-study-excerpt">How we helped a leading financial institution leverage artificial intelligence to revolutionize customer service and operational efficiency.</p>
+                        <div class="case-study-results">
+                            <div class="result-item">
+                                <span class="result-value">45%</span>
+                                <span class="result-label">Cost Reduction</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-value">3.2x</span>
+                                <span class="result-label">Faster Processing</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-value">92%</span>
+                                <span class="result-label">Customer Satisfaction</span>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-pulse">Read Full Case Study</a>
+                    </div>
+                </div>
+
+                <div class="case-study-card" data-aos="fade-left" data-aos-delay="300">
+                    <div class="case-study-image">
+                        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Healthcare Innovation Case Study">
+                    </div>
+                    <div class="case-study-content">
+                        <div class="case-study-header">
+                            <span class="case-study-category">Product Design</span>
+                            <span class="case-study-duration">8 Months</span>
+                        </div>
+                        <h3>Revolutionizing Healthcare Access</h3>
+                        <p class="case-study-excerpt">Our journey designing a patient-centric mobile platform that transformed healthcare delivery and improved patient outcomes.</p>
+                        <div class="case-study-results">
+                            <div class="result-item">
+                                <span class="result-value">78%</span>
+                                <span class="result-label">User Adoption</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-value">4.8★</span>
+                                <span class="result-label">App Store Rating</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-value">60%</span>
+                                <span class="result-label">Faster Appointments</span>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-pulse">Read Full Case Study</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials-gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up">Client Success Stories</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">Hear from organizations that have transformed their business through our innovation partnerships</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card-large" data-aos="flip-left" data-aos-delay="200">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"CBOI's innovative approach completely transformed our digital banking platform. The AI-powered solutions they implemented reduced our operational costs by 45% while dramatically improving customer satisfaction."</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="../assets/images/Sarah-NUVEW.webp" alt="Sarah Johnson">
+                            </div>
+                            <div class="author-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>Chief Digital Officer, Global Bank</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card-large" data-aos="flip-right" data-aos-delay="300">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"Working with CBOI was a game-changer for our healthcare organization. Their patient-centric design approach resulted in a mobile platform that our patients love and our staff finds incredibly efficient."</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="../assets/images/michael-chen.avif" alt="Dr. Michael Chen">
+                            </div>
+                            <div class="author-info">
+                                <h4>Dr. Michael Chen</h4>
+                                <p>CEO, Metropolitan Health System</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced CTA Section -->
+    <section class="section cta enhanced-cta">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2>Ready to Start Your Innovation Journey?</h2>
+                <p>Let's create your success story together. Explore how our proven approach can transform your organization.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-pulse">
+                        <i class="fas fa-calendar"></i> Start a Project
+                    </a>
+                    <a href="services.html" class="btn btn-secondary btn-pulse">
+                        <i class="fas fa-rocket"></i> Explore Services
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon"><img src="../assets/images/logo-white.svg" alt="CBOI Logo"></span>
+                        <span>CBOI</span>
+                    </div>
+                    <p>Council and Board of Innovation - Transforming visionary ideas into impactful realities through creative innovation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Ideation & Strategy</a></li>
+                        <li><a href="services.html">Design Innovation</a></li>
+                        <li><a href="services.html">Digital Transformation</a></li>
+                        <li><a href="services.html">Innovation Workshops</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="gallery.html">Case Studies</a></li>
+                        <li><a href="faqs.html">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Innovation District, Creative City</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> hello@cboi.org</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CBOI - Council and Board of Innovation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightbox-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="lightbox-image">
+                <img src="" alt="" id="lightbox-img">
+            </div>
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-description"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="../js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        // Enhanced Gallery Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            const searchInput = document.getElementById('gallery-search');
+            const loadMoreBtn = document.getElementById('load-more');
+            const lightbox = document.getElementById('lightbox');
+            const lightboxClose = document.getElementById('lightbox-close');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const lightboxTitle = document.getElementById('lightbox-title');
+            const lightboxDescription = document.getElementById('lightbox-description');
+
+            // Animated Counter for Stats
+            function animateCounter(element) {
+                const finalValue = parseInt(element.getAttribute('data-count'));
+                const duration = 2000;
+                const frameDuration = 1000 / 60;
+                const totalFrames = Math.round(duration / frameDuration);
+                let frame = 0;
+                
+                const counter = setInterval(() => {
+                    frame++;
+                    const progress = frame / totalFrames;
+                    let currentValue;
+                    
+                    if (element.getAttribute('data-count') === '150') {
+                        currentValue = Math.round(finalValue * progress);
+                        element.textContent = currentValue + '+';
+                    } else {
+                        currentValue = Math.round(finalValue * progress);
+                        element.textContent = currentValue + (element.getAttribute('data-count') === '96' ? '%' : '');
+                    }
+                    
+                    if (frame === totalFrames) {
+                        clearInterval(counter);
+                        element.classList.add('animated');
+                        setTimeout(() => {
+                            element.classList.remove('animated');
+                        }, 300);
+                    }
+                }, frameDuration);
+            }
+
+            // Initialize counters
+            document.querySelectorAll('.gallery-stat .stat-number[data-count]').forEach(counter => {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            animateCounter(entry.target);
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.5 });
+                observer.observe(counter);
+            });
+
+            // Enhanced Filter functionality
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Update active button
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    
+                    const filter = btn.dataset.filter;
+                    
+                    // Filter items with enhanced animations
+                    galleryItems.forEach(item => {
+                        if (filter === 'all' || item.dataset.categories.includes(filter)) {
+                            item.style.display = 'block';
+                            setTimeout(() => {
+                                item.style.opacity = '1';
+                                item.style.transform = 'scale(1)';
+                            }, 100);
+                        } else {
+                            item.style.opacity = '0';
+                            item.style.transform = 'scale(0.8)';
+                            setTimeout(() => {
+                                item.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+
+            // Enhanced filter button interactions
+            filterBtns.forEach(btn => {
+                btn.addEventListener('mouseenter', function() {
+                    if (!this.classList.contains('active')) {
+                        this.style.transform = 'translateY(-2px)';
+                        this.style.boxShadow = '0 5px 15px rgba(0, 0, 0, 0.1)';
+                    }
+                });
+                
+                btn.addEventListener('mouseleave', function() {
+                    if (!this.classList.contains('active')) {
+                        this.style.transform = 'translateY(0)';
+                        this.style.boxShadow = 'none';
+                    }
+                });
+            });
+
+            // Enhanced Search functionality
+            searchInput.addEventListener('input', () => {
+                const searchTerm = searchInput.value.toLowerCase().trim();
+                
+                galleryItems.forEach(item => {
+                    const searchData = item.dataset.search.toLowerCase();
+                    
+                    if (searchTerm === '' || searchData.includes(searchTerm)) {
+                        item.style.display = 'block';
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                            item.style.transform = 'scale(1)';
+                        }, 100);
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'scale(0.8)';
+                        setTimeout(() => {
+                            item.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+
+            // Enhanced search box interactions
+            searchInput.addEventListener('focus', function() {
+                this.parentElement.style.transform = 'scale(1.02)';
+                this.parentElement.style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.1)';
+            });
+            
+            searchInput.addEventListener('blur', function() {
+                this.parentElement.style.transform = 'scale(1)';
+                this.parentElement.style.boxShadow = '0 5px 15px rgba(0, 0, 0, 0.05)';
+            });
+
+            // Enhanced Load more functionality
+            let visibleItems = 6;
+            const allItems = Array.from(galleryItems);
+            
+            loadMoreBtn.addEventListener('click', () => {
+                const nextItems = allItems.slice(visibleItems, visibleItems + 3);
+                nextItems.forEach(item => {
+                    item.style.display = 'block';
+                    setTimeout(() => {
+                        item.style.opacity = '1';
+                        item.style.transform = 'scale(1)';
+                    }, 100);
+                });
+                visibleItems += 3;
+                
+                if (visibleItems >= allItems.length) {
+                    loadMoreBtn.style.display = 'none';
+                }
+            });
+
+            // Enhanced project card interactions
+            galleryItems.forEach(item => {
+                item.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-10px) scale(1.02)';
+                    this.style.boxShadow = '0 20px 40px rgba(0, 0, 0, 0.15)';
+                });
+                
+                item.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                    this.style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.05)';
+                });
+            });
+
+            // Enhanced action button interactions
+            const actionBtns = document.querySelectorAll('.action-btn');
+            actionBtns.forEach(btn => {
+                btn.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.1)';
+                    this.style.background = 'rgba(255, 255, 255, 0.9)';
+                });
+                
+                btn.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1)';
+                    this.style.background = 'rgba(255, 255, 255, 0.8)';
+                });
+            });
+
+            // Enhanced Lightbox functionality
+            const expandButtons = document.querySelectorAll('.expand-image');
+            expandButtons.forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const projectCard = btn.closest('.project-card');
+                    const image = projectCard.querySelector('img');
+                    const title = projectCard.querySelector('.project-title').textContent;
+                    const description = projectCard.querySelector('.project-description').textContent;
+                    
+                    lightboxImg.src = image.src;
+                    lightboxImg.alt = image.alt;
+                    lightboxTitle.textContent = title;
+                    lightboxDescription.textContent = description;
+                    
+                    lightbox.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                });
+            });
+
+            // Close lightbox
+            lightboxClose.addEventListener('click', () => {
+                lightbox.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            });
+
+            lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox) {
+                    lightbox.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                }
+            });
+
+            // Enhanced View details functionality
+            const viewDetailsBtns = document.querySelectorAll('.view-details');
+            viewDetailsBtns.forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const projectId = btn.dataset.project;
+                    // Add animation before navigation
+                    btn.style.transform = 'scale(0.9)';
+                    setTimeout(() => {
+                        btn.style.transform = 'scale(1)';
+                        // In a real implementation, this would navigate to a detailed project page
+                        alert(`Viewing details for project ${projectId}. This would navigate to a detailed project page.`);
+                    }, 150);
+                });
+            });
+
+            // Enhanced case study card interactions
+            const caseStudyCards = document.querySelectorAll('.case-study-card');
+            caseStudyCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px)';
+                    this.style.boxShadow = '0 15px 30px rgba(0, 0, 0, 0.1)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                    this.style.boxShadow = '0 5px 15px rgba(0, 0, 0, 0.05)';
+                });
+            });
+
+            // Enhanced testimonial card interactions
+            const testimonialCards = document.querySelectorAll('.testimonial-card-large');
+            testimonialCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px) scale(1.02)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+
+            // Initialize - show only first 6 items
+            allItems.forEach((item, index) => {
+                if (index >= 6) {
+                    item.style.display = 'none';
+                }
+            });
+
+            console.log('Enhanced Gallery page animations loaded successfully!');
+        });
+    </script>
+</body>
+</html>

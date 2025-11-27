@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Studies - CBOI</title>
+    <link rel="shortcut icon" href="../assets/images/logo.svg" type="image/x-icon">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/colors-enhance.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@300;400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Progress -->
+    <div class="loading-progress minimal" id="loadingProgress">
+        <div class="loading-container">
+            <div class="loading-brand">
+                <div class="loading-logo">
+                    <img src="../assets/images/logo.svg" alt="CBOI Logo">
+                </div>
+                <span class="loading-name">CBOI</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html">
+                    <span class="logo-icon"><img src="../assets/images/logo.svg" alt="logo"></span>
+                    <span>CBOI</span>
+                </a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <div class="nav-dropdown">
+                    <a href="services.html" class="nav-link dropdown-toggle">
+                        Services <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="ideation-strategy.html" class="dropdown-link">Ideation & Strategy</a>
+                        <a href="design-innovation.html" class="dropdown-link">Design Innovation</a>
+                        <a href="digital-transformation.html" class="dropdown-link">Digital Transformation</a>
+                        <a href="innovation-workshops.html" class="dropdown-link">Innovation Workshops</a>
+                    </div>
+                </div>
+                <div class="nav-dropdown">
+                    <a href="about.html" class="nav-link active dropdown-toggle">
+                        Company <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="about.html" class="dropdown-link">About Us</a>
+                        <a href="team.html" class="dropdown-link">Our Team</a>
+                        <a href="case-study.html" class="dropdown-link active">Case Studies</a>
+                        <a href="faqs.html" class="dropdown-link">FAQs</a>
+                    </div>
+                </div>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="contact.html" class="btn btn-nav">Get Started</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Case Studies Hero Section with Enhanced Background -->
+    <section class="case-studies-hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="case-studies-hero-content">
+                <h1 class="case-studies-title" data-aos="fade-up" data-aos-delay="200">Our Impact Stories</h1>
+                <p class="case-studies-subtitle" data-aos="fade-up" data-aos-delay="400">Discover how we've helped organizations transform their businesses through innovative solutions and strategic partnerships.</p>
+                <div class="case-studies-stats" data-aos="fade-up" data-aos-delay="600">
+                    <div class="case-studies-stat" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="stat-number" data-count="150">150+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="case-studies-stat" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="stat-number" data-count="98">98%</div>
+                        <div class="stat-label">Client Satisfaction</div>
+                    </div>
+                    <div class="case-studies-stat" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="stat-number" data-count="50">$50M+</div>
+                        <div class="stat-label">Value Generated</div>
+                    </div>
+                    <div class="case-studies-stat" data-aos="zoom-in" data-aos-delay="500">
+                        <div class="stat-number" data-count="25">25</div>
+                        <div class="stat-label">Industries Served</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Case Studies Filters -->
+    <section class="case-studies-filters-section">
+        <div class="container">
+            <div class="case-studies-filters" data-aos="fade-up">
+                <button class="case-study-filter-btn active" data-filter="all">All Projects</button>
+                <button class="case-study-filter-btn" data-filter="strategy">Strategy</button>
+                <button class="case-study-filter-btn" data-filter="design">Design</button>
+                <button class="case-study-filter-btn" data-filter="technology">Technology</button>
+                <button class="case-study-filter-btn" data-filter="transformation">Transformation</button>
+                <button class="case-study-filter-btn" data-filter="featured">Featured</button>
+            </div>
+            <div class="search-box" data-aos="fade-up" data-aos-delay="200">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search case studies..." id="case-study-search">
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Case Studies Section -->
+    <section class="section main-case-studies">
+        <div class="container">
+            <!-- Featured Case Study -->
+            <!-- Featured Case Study - Fixed Version -->
+            <div class="featured-case-study" data-aos="fade-up" data-category="featured">
+                <div class="featured-case-study-content" data-aos="fade-right" data-aos-delay="200">
+                    <div class="featured-badge">
+                        <i class="fas fa-star"></i>
+                        Featured Project
+                    </div>
+                    <div class="featured-text-content">
+                        <h2>Revolutionizing Retail Experience for Global Brand</h2>
+                        <p class="featured-excerpt">Transformed a traditional retail chain into an omnichannel powerhouse, resulting in 45% revenue growth and 67% customer satisfaction improvement.</p>
+                        <div class="featured-results">
+                            <div class="result-item" data-aos="zoom-in" data-aos-delay="300">
+                                <div class="result-value">45%</div>
+                                <div class="result-label">Revenue Growth</div>
+                            </div>
+                            <div class="result-item" data-aos="zoom-in" data-aos-delay="400">
+                                <div class="result-value">67%</div>
+                                <div class="result-label">Customer Satisfaction</div>
+                            </div>
+                            <div class="result-item" data-aos="zoom-in" data-aos-delay="500">
+                                <div class="result-value">3.2x</div>
+                                <div class="result-label">ROI</div>
+                            </div>
+                        </div>
+                        <a href="case-study-detail.html" class="btn btn-primary btn-pulse">Read Full Case Study</a>
+                    </div>
+                </div>
+                <div class="featured-case-study-visual" data-aos="fade-left" data-aos-delay="300">
+                    <div class="featured-visual-placeholder">
+                        <i class="fas fa-store"></i>
+                        <p>Retail Transformation</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Case Studies Grid -->
+            <div class="case-studies-grid">
+                <!-- Case Study 1 -->
+                <div class="case-study-card" data-aos="zoom-in" data-aos-delay="200" data-category="strategy technology">
+                    <div class="case-study-image">
+                        <div class="case-study-overlay">
+                            <div class="case-study-badge strategy">Strategy</div>
+                            <div class="case-study-actions">
+                                <button class="action-btn" title="Quick View">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <button class="action-btn" title="Save">
+                                    <i class="fas fa-bookmark"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="image-placeholder fintech">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="case-study-info">
+                        <div class="case-study-meta">
+                            <span class="case-study-category">Strategy & Technology</span>
+                            <span class="case-study-duration">6 Months</span>
+                        </div>
+                        <h3 class="case-study-title">FinTech Platform Innovation</h3>
+                        <p class="case-study-description">Developed a comprehensive digital strategy for a financial services company, resulting in a 200% increase in digital adoption.</p>
+                        <div class="case-study-stats">
+                            <div class="case-study-stat">
+                                <div class="stat-value">200%</div>
+                                <div class="stat-label">Digital Adoption</div>
+                            </div>
+                            <div class="case-study-stat">
+                                <div class="stat-value">89%</div>
+                                <div class="stat-label">Cost Reduction</div>
+                            </div>
+                        </div>
+                        <div class="case-study-cta">
+                            <a href="case-study-detail.html" class="btn-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 2 -->
+                <div class="case-study-card" data-aos="zoom-in" data-aos-delay="300" data-category="design transformation">
+                    <div class="case-study-image">
+                        <div class="case-study-overlay">
+                            <div class="case-study-badge design">Design</div>
+                            <div class="case-study-actions">
+                                <button class="action-btn" title="Quick View">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <button class="action-btn" title="Save">
+                                    <i class="fas fa-bookmark"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="image-placeholder healthcare">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                    </div>
+                    <div class="case-study-info">
+                        <div class="case-study-meta">
+                            <span class="case-study-category">Design & Transformation</span>
+                            <span class="case-study-duration">4 Months</span>
+                        </div>
+                        <h3 class="case-study-title">Healthcare Patient Experience</h3>
+                        <p class="case-study-description">Redesigned patient journey for a healthcare provider, improving satisfaction scores by 75% and reducing wait times by 40%.</p>
+                        <div class="case-study-stats">
+                            <div class="case-study-stat">
+                                <div class="stat-value">75%</div>
+                                <div class="stat-label">Satisfaction Improvement</div>
+                            </div>
+                            <div class="case-study-stat">
+                                <div class="stat-value">40%</div>
+                                <div class="stat-label">Wait Time Reduction</div>
+                            </div>
+                        </div>
+                        <div class="case-study-cta">
+                            <a href="case-study-detail.html" class="btn-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 3 -->
+                <div class="case-study-card" data-aos="zoom-in" data-aos-delay="400" data-category="technology transformation">
+                    <div class="case-study-image">
+                        <div class="case-study-overlay">
+                            <div class="case-study-badge technology">Technology</div>
+                            <div class="case-study-badge award">
+                                <i class="fas fa-trophy"></i>
+                                Award Winner
+                            </div>
+                            <div class="case-study-actions">
+                                <button class="action-btn" title="Quick View">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <button class="action-btn" title="Save">
+                                    <i class="fas fa-bookmark"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="image-placeholder manufacturing">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                    </div>
+                    <div class="case-study-info">
+                        <div class="case-study-meta">
+                            <span class="case-study-category">Technology & Transformation</span>
+                            <span class="case-study-duration">8 Months</span>
+                        </div>
+                        <h3 class="case-study-title">Smart Manufacturing Implementation</h3>
+                        <p class="case-study-description">Implemented IoT and AI solutions for a manufacturing company, increasing production efficiency by 55% and reducing downtime by 70%.</p>
+                        <div class="case-study-stats">
+                            <div class="case-study-stat">
+                                <div class="stat-value">55%</div>
+                                <div class="stat-label">Efficiency Gain</div>
+                            </div>
+                            <div class="case-study-stat">
+                                <div class="stat-value">70%</div>
+                                <div class="stat-label">Downtime Reduction</div>
+                            </div>
+                        </div>
+                        <div class="case-study-cta">
+                            <a href="case-study-detail.html" class="btn-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 4 -->
+                <div class="case-study-card" data-aos="zoom-in" data-aos-delay="200" data-category="strategy design">
+                    <div class="case-study-image">
+                        <div class="case-study-overlay">
+                            <div class="case-study-badge strategy">Strategy</div>
+                            <div class="case-study-actions">
+                                <button class="action-btn" title="Quick View">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <button class="action-btn" title="Save">
+                                    <i class="fas fa-bookmark"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="image-placeholder education">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                    </div>
+                    <div class="case-study-info">
+                        <div class="case-study-meta">
+                            <span class="case-study-category">Strategy & Design</span>
+                            <span class="case-study-duration">5 Months</span>
+                        </div>
+                        <h3 class="case-study-title">EdTech Platform Launch</h3>
+                        <p class="case-study-description">Developed and launched an educational technology platform that reached 1 million users in the first year with 95% satisfaction rate.</p>
+                        <div class="case-study-stats">
+                            <div class="case-study-stat">
+                                <div class="stat-value">1M+</div>
+                                <div class="stat-label">Users Reached</div>
+                            </div>
+                            <div class="case-study-stat">
+                                <div class="stat-value">95%</div>
+                                <div class="stat-label">Satisfaction Rate</div>
+                            </div>
+                        </div>
+                        <div class="case-study-cta">
+                            <a href="case-study-detail.html" class="btn-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 5 -->
+                <div class="case-study-card" data-aos="zoom-in" data-aos-delay="300" data-category="technology">
+                    <div class="case-study-image">
+                        <div class="case-study-overlay">
+                            <div class="case-study-badge technology">Technology</div>
+                            <div class="case-study-actions">
+                                <button class="action-btn" title="Quick View">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <button class="action-btn" title="Save">
+                                    <i class="fas fa-bookmark"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="image-placeholder logistics">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                    </div>
+                    <div class="case-study-info">
+                        <div class="case-study-meta">
+                            <span class="case-study-category">Technology</span>
+                            <span class="case-study-duration">7 Months</span>
+                        </div>
+                        <h3 class="case-study-title">Logistics Optimization AI</h3>
+                        <p class="case-study-description">Built an AI-powered logistics platform that reduced delivery times by 45% and operational costs by 35% for a global shipping company.</p>
+                        <div class="case-study-stats">
+                            <div class="case-study-stat">
+                                <div class="stat-value">45%</div>
+                                <div class="stat-label">Faster Delivery</div>
+                            </div>
+                            <div class="case-study-stat">
+                                <div class="stat-value">35%</div>
+                                <div class="stat-label">Cost Reduction</div>
+                            </div>
+                        </div>
+                        <div class="case-study-cta">
+                            <a href="case-study-detail.html" class="btn-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 6 -->
+                <div class="case-study-card" data-aos="zoom-in" data-aos-delay="400" data-category="design transformation">
+                    <div class="case-study-image">
+                        <div class="case-study-overlay">
+                            <div class="case-study-badge design">Design</div>
+                            <div class="case-study-actions">
+                                <button class="action-btn" title="Quick View">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <button class="action-btn" title="Save">
+                                    <i class="fas fa-bookmark"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="image-placeholder retail">
+                            <i class="fas fa-shopping-bag"></i>
+                        </div>
+                    </div>
+                    <div class="case-study-info">
+                        <div class="case-study-meta">
+                            <span class="case-study-category">Design & Transformation</span>
+                            <span class="case-study-duration">3 Months</span>
+                        </div>
+                        <h3 class="case-study-title">E-commerce UX Overhaul</h3>
+                        <p class="case-study-description">Complete UX redesign for an e-commerce platform resulting in 120% increase in conversions and 85% reduction in cart abandonment.</p>
+                        <div class="case-study-stats">
+                            <div class="case-study-stat">
+                                <div class="stat-value">120%</div>
+                                <div class="stat-label">Conversion Increase</div>
+                            </div>
+                            <div class="case-study-stat">
+                                <div class="stat-value">85%</div>
+                                <div class="stat-label">Cart Abandonment Reduction</div>
+                            </div>
+                        </div>
+                        <div class="case-study-cta">
+                            <a href="case-study-detail.html" class="btn-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Section -->
+            <div class="load-more-section" data-aos="fade-up">
+                <button class="btn btn-outline btn-pulse" id="load-more-btn">
+                    <i class="fas fa-plus"></i> Load More Case Studies
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials-gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up">Client Testimonials</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">Hear directly from the organizations we've helped transform</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card-large" data-aos="flip-left" data-aos-delay="200">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"Working with CBOI completely transformed our approach to digital innovation. Their strategic insights and technical expertise helped us achieve results we never thought possible. The 45% revenue growth we experienced was directly attributable to their innovative solutions."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-image">
+                            <img src="../assets/images/Sarah-NUVEW.webp" alt="user-image">
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Chief Innovation Officer, RetailCorp</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card-large" data-aos="flip-up" data-aos-delay="300">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"The design thinking workshop facilitated by CBOI unlocked creativity across our entire organization. We generated over 200 viable ideas in just two days, and three of them have already become successful product lines. Their methodology is truly transformative."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-image">
+                            <img src="../assets/images/michael-chen.avif" alt="user-image">
+                        </div>
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <p>Product Director, TechSolutions Inc.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card-large" data-aos="flip-right" data-aos-delay="400">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"CBOI's digital transformation roadmap provided the clarity and direction we needed to modernize our operations. Their team's deep industry knowledge and technical expertise made the complex seem simple. We're now operating at efficiency levels we only dreamed of before."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-image">
+                            <img src="../assets/images/david.jpg" alt="user-image">
+                        </div>
+                        <div class="author-info">
+                            <h4>David Martinez</h4>
+                            <p>CEO, Manufacturing Innovations</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced CTA Section -->
+    <section class="section cta enhanced-cta">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2>Ready to Create Your Success Story?</h2>
+                <p>Let's discuss how we can help transform your organization with innovative solutions and proven methodologies.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-pulse">
+                        <i class="fas fa-calendar"></i> Start Your Project
+                    </a>
+                    <a href="services.html" class="btn btn-secondary btn-pulse">
+                        <i class="fas fa-list"></i> Explore Our Services
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon"><img src="../assets/images/logo-white.svg" alt="CBOI Logo"></span>
+                        <span>CBOI</span>
+                    </div>
+                    <p>Council and Board of Innovation - Transforming visionary ideas into impactful realities through creative innovation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Ideation & Strategy</a></li>
+                        <li><a href="services.html">Design Innovation</a></li>
+                        <li><a href="services.html">Digital Transformation</a></li>
+                        <li><a href="services.html">Innovation Workshops</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="gallery.html">Case Studies</a></li>
+                        <li><a href="faqs.html">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Innovation District, Creative City</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> hello@cboi.org</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CBOI - Council and Board of Innovation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="case-study-lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightbox-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="lightbox-body">
+                <!-- Lightbox content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="../js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        // Enhanced Case Studies Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.case-study-filter-btn');
+            const caseStudyCards = document.querySelectorAll('.case-study-card');
+            const searchInput = document.getElementById('case-study-search');
+            const loadMoreBtn = document.getElementById('load-more-btn');
+            const lightbox = document.getElementById('case-study-lightbox');
+            const lightboxClose = document.getElementById('lightbox-close');
+
+            // Animated Counter for Stats
+            function animateCounter(element) {
+                const finalValue = parseInt(element.getAttribute('data-count'));
+                const duration = 2000;
+                const frameDuration = 1000 / 60;
+                const totalFrames = Math.round(duration / frameDuration);
+                let frame = 0;
+                
+                const counter = setInterval(() => {
+                    frame++;
+                    const progress = frame / totalFrames;
+                    let currentValue;
+                    
+                    if (element.getAttribute('data-count') === '50') {
+                        currentValue = Math.round(finalValue * progress);
+                        element.textContent = '$' + currentValue + 'M+';
+                    } else {
+                        currentValue = Math.round(finalValue * progress);
+                        element.textContent = currentValue + (element.getAttribute('data-count') === '150' ? '+' : '%');
+                    }
+                    
+                    if (frame === totalFrames) {
+                        clearInterval(counter);
+                        element.classList.add('animated');
+                        setTimeout(() => {
+                            element.classList.remove('animated');
+                        }, 300);
+                    }
+                }, frameDuration);
+            }
+
+            // Initialize counters
+            document.querySelectorAll('.case-studies-stat .stat-number[data-count]').forEach(counter => {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            animateCounter(entry.target);
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.5 });
+                observer.observe(counter);
+            });
+
+            // Filter functionality
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Update active button
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    
+                    const filter = btn.dataset.filter;
+                    
+                    // Filter case studies
+                    caseStudyCards.forEach(card => {
+                        if (filter === 'all' || card.dataset.category.includes(filter)) {
+                            card.style.display = 'block';
+                            setTimeout(() => {
+                                card.style.opacity = '1';
+                                card.style.transform = 'scale(1)';
+                            }, 100);
+                        } else {
+                            card.style.opacity = '0';
+                            card.style.transform = 'scale(0.8)';
+                            setTimeout(() => {
+                                card.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+
+            // Search functionality
+            searchInput.addEventListener('input', (e) => {
+                const searchTerm = e.target.value.toLowerCase();
+                
+                caseStudyCards.forEach(card => {
+                    const title = card.querySelector('.case-study-title').textContent.toLowerCase();
+                    const description = card.querySelector('.case-study-description').textContent.toLowerCase();
+                    const category = card.querySelector('.case-study-category').textContent.toLowerCase();
+                    
+                    if (title.includes(searchTerm) || description.includes(searchTerm) || category.includes(searchTerm)) {
+                        card.style.display = 'block';
+                        setTimeout(() => {
+                            card.style.opacity = '1';
+                            card.style.transform = 'scale(1)';
+                        }, 100);
+                    } else {
+                        card.style.opacity = '0';
+                        card.style.transform = 'scale(0.8)';
+                        setTimeout(() => {
+                            card.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+
+            // Load more functionality
+            let visibleCards = 6;
+            const allCards = Array.from(caseStudyCards);
+            
+            loadMoreBtn.addEventListener('click', () => {
+                const hiddenCards = allCards.slice(visibleCards, visibleCards + 3);
+                hiddenCards.forEach(card => {
+                    card.style.display = 'block';
+                    setTimeout(() => {
+                        card.style.opacity = '1';
+                        card.style.transform = 'scale(1)';
+                    }, 100);
+                });
+                visibleCards += 3;
+                
+                // Hide load more button if all cards are visible
+                if (visibleCards >= allCards.length) {
+                    loadMoreBtn.style.display = 'none';
+                }
+            });
+
+            // Enhanced hover effects for case study cards
+            caseStudyCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-10px) scale(1.02)';
+                    this.style.boxShadow = '0 20px 40px rgba(0, 0, 0, 0.15)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                    this.style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.05)';
+                });
+            });
+
+            // Enhanced filter button interactions
+            filterBtns.forEach(btn => {
+                btn.addEventListener('mouseenter', function() {
+                    if (!this.classList.contains('active')) {
+                        this.style.transform = 'translateY(-2px)';
+                    }
+                });
+                
+                btn.addEventListener('mouseleave', function() {
+                    if (!this.classList.contains('active')) {
+                        this.style.transform = 'translateY(0)';
+                    }
+                });
+            });
+
+            // Enhanced testimonial card interactions
+            const testimonialCards = document.querySelectorAll('.testimonial-card-large');
+            testimonialCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px)';
+                    this.style.boxShadow = '0 15px 30px rgba(0, 0, 0, 0.1)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                    this.style.boxShadow = '0 5px 15px rgba(0, 0, 0, 0.05)';
+                });
+            });
+
+            // Enhanced action button interactions
+            const actionBtns = document.querySelectorAll('.action-btn');
+            actionBtns.forEach(btn => {
+                btn.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.1)';
+                });
+                
+                btn.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1)';
+                });
+            });
+
+            console.log('Enhanced Case Studies page animations loaded successfully!');
+        });
+    </script>
+</body>
+</html>

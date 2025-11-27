@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - CBOI</title>
+    <link rel="shortcut icon" href="../assets/images/logo.svg" type="image/x-icon">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/colors-enhance.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@300;400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Progress -->
+    <div class="loading-progress minimal" id="loadingProgress">
+        <div class="loading-container">
+            <div class="loading-brand">
+                <div class="loading-logo">
+                    <img src="../assets/images/logo.svg" alt="CBOI Logo">
+                </div>
+                <span class="loading-name">CBOI</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html">
+                    <span class="logo-icon"><img src="../assets/images/logo.svg" alt="logo"></span>
+                    <span>CBOI</span>
+                </a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <div class="nav-dropdown">
+                    <a href="services.html" class="nav-link dropdown-toggle">
+                        Services <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="ideation-strategy.html" class="dropdown-link">Ideation & Strategy</a>
+                        <a href="design-innovation.html" class="dropdown-link">Design Innovation</a>
+                        <a href="digital-transformation.html" class="dropdown-link">Digital Transformation</a>
+                        <a href="innovation-workshops.html" class="dropdown-link">Innovation Workshops</a>
+                    </div>
+                </div>
+                <div class="nav-dropdown">
+                    <a href="about.html" class="nav-link dropdown-toggle">
+                        Company <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="about.html" class="dropdown-link">About Us</a>
+                        <a href="team.html" class="dropdown-link">Our Team</a>
+                        <a href="case-study.html" class="dropdown-link">Case Studies</a>
+                        <a href="faqs.html" class="dropdown-link">FAQs</a>
+                    </div>
+                </div>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <a href="contact.html" class="btn btn-nav">Get Started</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero Section with Enhanced Background -->
+    <section class="contact-hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="contact-hero-content">
+                <h1 class="contact-title" data-aos="fade-up" data-aos-delay="200">Let's Create Something Extraordinary Together</h1>
+                <p class="contact-subtitle" data-aos="fade-up" data-aos-delay="400">Ready to transform your ideas into reality? Get in touch with our innovation experts and start your journey today.</p>
+                <div class="contact-hero-stats" data-aos="fade-up" data-aos-delay="600">
+                    <div class="contact-stat" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="stat-number">24h</div>
+                        <div class="stat-label">Response Time</div>
+                    </div>
+                    <div class="contact-stat" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="stat-number" data-count="98">98%</div>
+                        <div class="stat-label">Client Satisfaction</div>
+                    </div>
+                    <div class="contact-stat" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="stat-number" data-count="150">150+</div>
+                        <div class="stat-label">Projects Started Here</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Contact Main Section -->
+    <section class="section contact-main">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-section">
+                    <h2 class="section-title" data-aos="fade-up">Start Your Innovation Journey</h2>
+                    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">Fill out the form below and we'll get back to you within 24 hours</p>
+                    
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group" data-aos="fade-right" data-aos-delay="200">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group" data-aos="fade-left" data-aos-delay="200">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group" data-aos="fade-right" data-aos-delay="300">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group" data-aos="fade-left" data-aos-delay="300">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group" data-aos="fade-up" data-aos-delay="400">
+                            <label for="company">Company / Organization</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                        
+                        <div class="form-group" data-aos="fade-up" data-aos-delay="500">
+                            <label for="service">Service Interest</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service</option>
+                                <option value="ideation">Ideation & Strategy</option>
+                                <option value="design">Design Innovation</option>
+                                <option value="digital">Digital Transformation</option>
+                                <option value="ai">AI & Automation</option>
+                                <option value="cybersecurity">Cybersecurity</option>
+                                <option value="workshops">Innovation Workshops</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group" data-aos="fade-up" data-aos-delay="600">
+                            <label for="message">Project Details *</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Tell us about your project, challenges, and goals..." required></textarea>
+                        </div>
+                        
+                        <div class="form-group" data-aos="fade-up" data-aos-delay="700">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="newsletter" checked>
+                                <span class="checkmark"></span>
+                                Subscribe to our innovation newsletter
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full btn-pulse" data-aos="zoom-in" data-aos-delay="800">
+                            <span class="btn-text">Send Message</span>
+                            <span class="btn-loading">
+                                <i class="fas fa-spinner fa-spin"></i> Sending...
+                            </span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info-section">
+                    <div class="contact-info-card" data-aos="fade-left" data-aos-delay="300">
+                        <h3>Get In Touch</h3>
+                        <p>We're here to help you navigate your innovation journey. Reach out through any of these channels.</p>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-method" data-aos="fade-up" data-aos-delay="400">
+                                <div class="method-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="method-info">
+                                    <h4>Visit Our Office</h4>
+                                    <p>Innovation District<br>Creative City, CC 10001</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-method" data-aos="fade-up" data-aos-delay="500">
+                                <div class="method-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="method-info">
+                                    <h4>Call Us</h4>
+                                    <p>+1 (555) 123-4567<br>Mon-Fri, 9AM-6PM EST</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-method" data-aos="fade-up" data-aos-delay="600">
+                                <div class="method-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="method-info">
+                                    <h4>Email Us</h4>
+                                    <p>hello@cboi.org<br>responses within 24 hours</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="office-hours" data-aos="fade-up" data-aos-delay="700">
+                            <h4>Office Hours</h4>
+                            <div class="hours-grid">
+                                <div class="hours-day">
+                                    <span>Monday - Friday</span>
+                                    <span>9:00 AM - 6:00 PM</span>
+                                </div>
+                                <div class="hours-day">
+                                    <span>Saturday</span>
+                                    <span>10:00 AM - 2:00 PM</span>
+                                </div>
+                                <div class="hours-day">
+                                    <span>Sunday</span>
+                                    <span>Closed</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Help Card -->
+                    <div class="help-card" data-aos="zoom-in" data-aos-delay="800">
+                        <div class="help-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h4>Need Immediate Help?</h4>
+                        <p>For urgent inquiries, call our innovation hotline:</p>
+                        <div class="hotline-number">
+                            <i class="fas fa-phone"></i>
+                            +1 (555) 123-HELP
+                        </div>
+                        <p class="help-note">Available 24/7 for existing clients</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Offices Section -->
+    <section class="section global-offices">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up">Our Global Offices</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">Connect with our innovation teams around the world</p>
+            </div>
+            <div class="offices-grid">
+                <div class="office-card" data-aos="fade-right" data-aos-delay="200">
+                    <div class="office-header na">
+                        <div class="office-flag">
+                            <i class="fas fa-flag-usa"></i>
+                        </div>
+                        <h3>North America</h3>
+                    </div>
+                    <div class="office-info">
+                        <div class="office-address">
+                            <h4>San Francisco HQ</h4>
+                            <p>Innovation Tower, 123 Tech Street<br>San Francisco, CA 94105</p>
+                        </div>
+                        <div class="office-contact">
+                            <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                            <p><i class="fas fa-envelope"></i> sf@cboi.org</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="office-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="office-header europe">
+                        <div class="office-flag">
+                            <i class="fas fa-globe-europe"></i>
+                        </div>
+                        <h3>Europe</h3>
+                    </div>
+                    <div class="office-info">
+                        <div class="office-address">
+                            <h4>London Office</h4>
+                            <p>Innovation House, 45 Tech Square<br>London, UK EC2A 4BQ</p>
+                        </div>
+                        <div class="office-contact">
+                            <p><i class="fas fa-phone"></i> +44 20 7946 0958</p>
+                            <p><i class="fas fa-envelope"></i> london@cboi.org</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="office-card" data-aos="fade-left" data-aos-delay="400">
+                    <div class="office-header asia">
+                        <div class="office-flag">
+                            <i class="fas fa-globe-asia"></i>
+                        </div>
+                        <h3>Asia Pacific</h3>
+                    </div>
+                    <div class="office-info">
+                        <div class="office-address">
+                            <h4>Singapore Office</h4>
+                            <p>Innovation Center, 78 Tech Avenue<br>Singapore 018989</p>
+                        </div>
+                        <div class="office-contact">
+                            <p><i class="fas fa-phone"></i> +65 6012 3456</p>
+                            <p><i class="fas fa-envelope"></i> singapore@cboi.org</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Preview Section -->
+    <section class="section faq-preview">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up">Frequently Asked Questions</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">Quick answers to common questions about working with us</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item" data-aos="flip-left" data-aos-delay="200">
+                    <div class="faq-question">
+                        <h4>How quickly can you start a project?</h4>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We can typically begin discovery sessions within 48 hours of initial contact. Full project kickoff usually occurs within 1-2 weeks, depending on project complexity and your availability.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="flip-left" data-aos-delay="300">
+                    <div class="faq-question">
+                        <h4>What's your typical project timeline?</h4>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Project timelines vary based on scope, but most innovation projects range from 8-16 weeks. We provide detailed timelines during our initial consultation based on your specific needs.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="flip-right" data-aos-delay="400">
+                    <div class="faq-question">
+                        <h4>Do you work with startups?</h4>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! We have special programs and flexible engagement models designed specifically for startups and growing businesses. Contact us to learn about our startup innovation packages.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="flip-right" data-aos-delay="500">
+                    <div class="faq-question">
+                        <h4>What industries do you serve?</h4>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We work across all industries including technology, healthcare, finance, retail, manufacturing, and education. Our innovation methodologies are adaptable to any sector.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="section-footer" data-aos="fade-up" data-aos-delay="600">
+                <a href="faqs.html" class="btn btn-secondary btn-pulse">View All FAQs</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced CTA Section -->
+    <section class="section cta enhanced-cta">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2>Ready to Begin Your Innovation Story?</h2>
+                <p>Join the forward-thinking organizations already transforming their future with CBOI</p>
+                <div class="cta-buttons">
+                    <a href="tel:+15551234567" class="btn btn-primary btn-pulse">
+                        <i class="fas fa-phone"></i> Call Us Now
+                    </a>
+                    <a href="mailto:hello@cboi.org" class="btn btn-secondary btn-pulse">
+                        <i class="fas fa-envelope"></i> Send Email
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon"><img src="../assets/images/logo-white.svg" alt="CBOI Logo"></span>
+                        <span>CBOI</span>
+                    </div>
+                    <p>Council and Board of Innovation - Transforming visionary ideas into impactful realities through creative innovation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Ideation & Strategy</a></li>
+                        <li><a href="services.html">Design Innovation</a></li>
+                        <li><a href="services.html">Digital Transformation</a></li>
+                        <li><a href="services.html">Innovation Workshops</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="gallery.html">Case Studies</a></li>
+                        <li><a href="faqs.html">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Innovation District, Creative City</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> hello@cboi.org</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CBOI - Council and Board of Innovation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        // Enhanced Contact Page Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById('contact-form');
+            const submitBtn = contactForm.querySelector('button[type="submit"]');
+            const btnText = submitBtn.querySelector('.btn-text');
+            const btnLoading = submitBtn.querySelector('.btn-loading');
+
+            // Animated Counter for Stats
+            function animateCounter(element) {
+                const finalValue = parseInt(element.getAttribute('data-count'));
+                const duration = 2000;
+                const frameDuration = 1000 / 60;
+                const totalFrames = Math.round(duration / frameDuration);
+                let frame = 0;
+                
+                const counter = setInterval(() => {
+                    frame++;
+                    const progress = frame / totalFrames;
+                    const currentValue = Math.round(finalValue * progress);
+                    
+                    element.textContent = currentValue + (element.getAttribute('data-count') === '150' ? '+' : '%');
+                    
+                    if (frame === totalFrames) {
+                        clearInterval(counter);
+                        element.classList.add('animated');
+                        setTimeout(() => {
+                            element.classList.remove('animated');
+                        }, 300);
+                    }
+                }, frameDuration);
+            }
+
+            // Initialize counters
+            document.querySelectorAll('.contact-stat .stat-number[data-count]').forEach(counter => {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            animateCounter(entry.target);
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.5 });
+                observer.observe(counter);
+            });
+
+            // Enhanced FAQ Toggle Functionality
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', () => {
+                    const faqItem = question.parentElement;
+                    const answer = faqItem.querySelector('.faq-answer');
+                    const icon = question.querySelector('i');
+                    
+                    // Toggle active class
+                    faqItem.classList.toggle('active');
+                    
+                    // Toggle icon with animation
+                    if (faqItem.classList.contains('active')) {
+                        icon.classList.remove('fa-plus');
+                        icon.classList.add('fa-minus');
+                        answer.style.maxHeight = answer.scrollHeight + 'px';
+                        
+                        // Add subtle animation
+                        faqItem.style.transform = 'translateY(-5px)';
+                        setTimeout(() => {
+                            faqItem.style.transform = 'translateY(0)';
+                        }, 300);
+                    } else {
+                        icon.classList.remove('fa-minus');
+                        icon.classList.add('fa-plus');
+                        answer.style.maxHeight = '0';
+                    }
+                });
+            });
+
+            // Enhanced hover effects for FAQ items
+            faqQuestions.forEach(question => {
+                question.addEventListener('mouseenter', function() {
+                    this.parentElement.style.transform = 'translateX(5px)';
+                    this.style.cursor = 'pointer';
+                });
+                
+                question.addEventListener('mouseleave', function() {
+                    if (!this.parentElement.classList.contains('active')) {
+                        this.parentElement.style.transform = 'translateX(0)';
+                    }
+                });
+            });
+
+            // Enhanced form interactions
+            const formInputs = document.querySelectorAll('.contact-form input, .contact-form textarea, .contact-form select');
+            formInputs.forEach(input => {
+                input.addEventListener('focus', function() {
+                    this.parentElement.classList.add('focused');
+                    this.style.transform = 'translateY(-2px)';
+                });
+                
+                input.addEventListener('blur', function() {
+                    if (this.value === '') {
+                        this.parentElement.classList.remove('focused');
+                    }
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+
+            // Enhanced office card interactions
+            const officeCards = document.querySelectorAll('.office-card');
+            officeCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-10px) scale(1.02)';
+                    this.style.boxShadow = '0 20px 40px rgba(0, 0, 0, 0.15)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                    this.style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.05)';
+                });
+            });
+
+            // Enhanced contact method interactions
+            const contactMethods = document.querySelectorAll('.contact-method');
+            contactMethods.forEach(method => {
+                method.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateX(10px)';
+                    this.style.background = 'rgba(63, 81, 181, 0.05)';
+                });
+                
+                method.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateX(0)';
+                    this.style.background = 'transparent';
+                });
+            });
+
+            // Enhanced help card interaction
+            const helpCard = document.querySelector('.help-card');
+            if (helpCard) {
+                helpCard.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.05) rotate(2deg)';
+                    this.style.boxShadow = '0 15px 35px rgba(63, 81, 181, 0.2)';
+                });
+                
+                helpCard.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1) rotate(0)';
+                    this.style.boxShadow = '0 10px 25px rgba(0, 0, 0, 0.1)';
+                });
+            }
+
+            // Form Submission with Enhanced Effects
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Show loading state with animation
+                    btnText.style.display = 'none';
+                    btnLoading.style.display = 'inline-block';
+                    submitBtn.disabled = true;
+                    submitBtn.style.transform = 'scale(0.95)';
+                    
+                    // Simulate form submission
+                    setTimeout(() => {
+                        // Show success message with enhanced effect
+                        const successMessage = document.createElement('div');
+                        successMessage.className = 'success-message';
+                        successMessage.innerHTML = `
+                            <div class="success-content" data-aos="zoom-in">
+                                <i class="fas fa-check-circle"></i>
+                                <h3>Message Sent Successfully!</h3>
+                                <p>Thank you for your message! We will get back to you within 24 hours.</p>
+                                <button class="btn btn-primary" onclick="this.parentElement.parentElement.remove()">Close</button>
+                            </div>
+                        `;
+                        document.body.appendChild(successMessage);
+                        
+                        // Reset form and button
+                        contactForm.reset();
+                        btnText.style.display = 'inline-block';
+                        btnLoading.style.display = 'none';
+                        submitBtn.disabled = false;
+                        submitBtn.style.transform = 'scale(1)';
+                    }, 2000);
+                });
+            }
+
+            // Auto-expand first FAQ on page load
+            setTimeout(() => {
+                const firstFaq = document.querySelector('.faq-item');
+                if (firstFaq && !firstFaq.classList.contains('active')) {
+                    firstFaq.classList.add('active');
+                    const answer = firstFaq.querySelector('.faq-answer');
+                    const icon = firstFaq.querySelector('i');
+                    icon.classList.remove('fa-plus');
+                    icon.classList.add('fa-minus');
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                }
+            }, 1000);
+
+            console.log('Enhanced Contact page animations loaded successfully!');
+        });
+    </script>
+
+    <style>
+        /* Success Message Styles */
+        .success-message {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+        }
+        
+        .success-content {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            text-align: center;
+            max-width: 500px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        
+        .success-content i {
+            font-size: 4rem;
+            color: #4CAF50;
+            margin-bottom: 1rem;
+        }
+        
+        .success-content h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+        
+        .success-content p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            color: var(--text-light);
+        }
+        
+        /* Form Focus States */
+        .form-group.focused label {
+            color: var(--primary);
+            transform: translateY(-5px);
+        }
+        
+        .form-group.focused input,
+        .form-group.focused textarea,
+        .form-group.focused select {
+            border-color: var(--primary);
+            box-shadow: 0 5px 15px rgba(63, 81, 181, 0.1);
+        }
+    </style>
+</body>
+</html>
